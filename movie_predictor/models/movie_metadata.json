@@ -1,0 +1,5458 @@
+[
+  {
+    "movie_id": 1,
+    "title": "Lagaan",
+    "year": 2001,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Sports",
+    "director": "Ashutosh Gowariker",
+    "actors": [
+      "Aamir Khan",
+      "Gracy Singh"
+    ],
+    "plot": "Lagaan - Village rebels against unfair British tax through cricket",
+    "budget": "25 Cr",
+    "collection": "65 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2001,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 2,
+    "title": "3 Idiots",
+    "year": 2009,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Rajkumar Hirani",
+    "actors": [
+      "Aamir Khan",
+      "Madhavan",
+      "Sharman Joshi"
+    ],
+    "plot": "3 Idiots - Three engineering students challenge a rigid education system",
+    "budget": "55 Cr",
+    "collection": "202 Cr",
+    "imdb_rating": 8.4,
+    "release_year": 2009,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 3,
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Drama",
+    "director": "Aditya Chopra",
+    "actors": [
+      "Shah Rukh Khan",
+      "Kajol"
+    ],
+    "plot": "Dilwale Dulhania Le Jayenge - Two NRIs fall in love during a Europe trip",
+    "budget": "4 Cr",
+    "collection": "100 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 1995,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 4,
+    "title": "Sholay",
+    "year": 1975,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Adventure",
+    "director": "Ramesh Sippy",
+    "actors": [
+      "Amitabh Bachchan",
+      "Dharmendra"
+    ],
+    "plot": "Sholay - Two criminals hired to capture a ruthless dacoit",
+    "budget": "2 Cr",
+    "collection": "35 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 1975,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 5,
+    "title": "Dangal",
+    "year": 2016,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Sports|Biography",
+    "director": "Nitesh Tiwari",
+    "actors": [
+      "Aamir Khan",
+      "Fatima Sana Shaikh"
+    ],
+    "plot": "Dangal - Father trains daughters to become wrestling champions",
+    "budget": "70 Cr",
+    "collection": "387 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2016,
+    "primary_genre": "Sports"
+  },
+  {
+    "movie_id": 6,
+    "title": "PK",
+    "year": 2014,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Rajkumar Hirani",
+    "actors": [
+      "Aamir Khan",
+      "Anushka Sharma"
+    ],
+    "plot": "PK - An alien questions religious practices on Earth",
+    "budget": "85 Cr",
+    "collection": "340 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2014,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 7,
+    "title": "Bajrangi Bhaijaan",
+    "year": 2015,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Comedy",
+    "director": "Kabir Khan",
+    "actors": [
+      "Salman Khan",
+      "Kareena Kapoor"
+    ],
+    "plot": "Bajrangi Bhaijaan - Man reunites a mute Pakistani girl with her family",
+    "budget": "90 Cr",
+    "collection": "320 Cr",
+    "imdb_rating": 8.0,
+    "release_year": 2015,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 8,
+    "title": "Andhadhun",
+    "year": 2018,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Crime",
+    "director": "Sriram Raghavan",
+    "actors": [
+      "Ayushmann Khurrana",
+      "Tabu"
+    ],
+    "plot": "Andhadhun - Blind pianist witnesses a murder in a twisted tale",
+    "budget": "32 Cr",
+    "collection": "75 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2018,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 9,
+    "title": "Taare Zameen Par",
+    "year": 2007,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Family",
+    "director": "Aamir Khan",
+    "actors": [
+      "Aamir Khan",
+      "Darsheel Safary"
+    ],
+    "plot": "Taare Zameen Par - Teacher helps a dyslexic child discover his talent",
+    "budget": "12 Cr",
+    "collection": "80 Cr",
+    "imdb_rating": 8.4,
+    "release_year": 2007,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 10,
+    "title": "Chak De India",
+    "year": 2007,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Sports|Drama",
+    "director": "Shimit Amin",
+    "actors": [
+      "Shah Rukh Khan"
+    ],
+    "plot": "Chak De India - Disgraced hockey coach leads women team to World Cup",
+    "budget": "30 Cr",
+    "collection": "70 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2007,
+    "primary_genre": "Sports"
+  },
+  {
+    "movie_id": 11,
+    "title": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Family",
+    "director": "Karan Johar",
+    "actors": [
+      "Shah Rukh Khan",
+      "Amitabh Bachchan",
+      "Kajol"
+    ],
+    "plot": "Kabhi Khushi Kabhie Gham - Family torn apart by class differences reunites",
+    "budget": "39 Cr",
+    "collection": "136 Cr",
+    "imdb_rating": 7.4,
+    "release_year": 2001,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 12,
+    "title": "Rang De Basanti",
+    "year": 2006,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Action",
+    "director": "Rakeysh Omprakash Mehra",
+    "actors": [
+      "Aamir Khan",
+      "Siddharth"
+    ],
+    "plot": "Rang De Basanti - College students inspired by freedom fighters take action",
+    "budget": "30 Cr",
+    "collection": "98 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2006,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 13,
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Romance",
+    "director": "Farhan Akhtar",
+    "actors": [
+      "Aamir Khan",
+      "Saif Ali Khan",
+      "Akshaye Khanna"
+    ],
+    "plot": "Dil Chahta Hai - Three friends navigate love and life after college",
+    "budget": "25 Cr",
+    "collection": "46 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2001,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 14,
+    "title": "Gangs of Wasseypur",
+    "year": 2012,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Crime|Action",
+    "director": "Anurag Kashyap",
+    "actors": [
+      "Manoj Bajpayee",
+      "Nawazuddin Siddiqui"
+    ],
+    "plot": "Gangs of Wasseypur - Multi-generational crime saga in a coal-mining town",
+    "budget": "7 Cr",
+    "collection": "51 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2012,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 15,
+    "title": "Barfi",
+    "year": 2012,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Comedy",
+    "director": "Anurag Basu",
+    "actors": [
+      "Ranbir Kapoor",
+      "Priyanka Chopra"
+    ],
+    "plot": "Barfi - Deaf-mute man wins hearts with his charm",
+    "budget": "32 Cr",
+    "collection": "120 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2012,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 16,
+    "title": "Queen",
+    "year": 2014,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Vikas Bahl",
+    "actors": [
+      "Kangana Ranaut"
+    ],
+    "plot": "Queen - Jilted bride goes on her honeymoon alone",
+    "budget": "26 Cr",
+    "collection": "97 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2014,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 17,
+    "title": "Gully Boy",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Music",
+    "director": "Zoya Akhtar",
+    "actors": [
+      "Ranveer Singh",
+      "Alia Bhatt"
+    ],
+    "plot": "Gully Boy - Mumbai slum rapper rises to fame through hip-hop",
+    "budget": "72 Cr",
+    "collection": "240 Cr",
+    "imdb_rating": 7.9,
+    "release_year": 2019,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 18,
+    "title": "Drishyam",
+    "year": 2015,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Crime",
+    "director": "Nishikant Kamat",
+    "actors": [
+      "Ajay Devgn",
+      "Tabu"
+    ],
+    "plot": "Drishyam - Man protects family by fabricating evidence after accidental killing",
+    "budget": "44 Cr",
+    "collection": "76 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2015,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 19,
+    "title": "Kahaani",
+    "year": 2012,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Mystery",
+    "director": "Sujoy Ghosh",
+    "actors": [
+      "Vidya Balan"
+    ],
+    "plot": "Kahaani - Pregnant woman searches for missing husband in Kolkata",
+    "budget": "8 Cr",
+    "collection": "76 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2012,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 20,
+    "title": "Piku",
+    "year": 2015,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Shoojit Sircar",
+    "actors": [
+      "Deepika Padukone",
+      "Amitabh Bachchan",
+      "Irrfan Khan"
+    ],
+    "plot": "Piku - Father-daughter road trip from Delhi to Kolkata",
+    "budget": "38 Cr",
+    "collection": "83 Cr",
+    "imdb_rating": 7.6,
+    "release_year": 2015,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 21,
+    "title": "Raazi",
+    "year": 2018,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Drama",
+    "director": "Meghna Gulzar",
+    "actors": [
+      "Alia Bhatt",
+      "Vicky Kaushal"
+    ],
+    "plot": "Raazi - Indian spy marries into a Pakistani military family",
+    "budget": "35 Cr",
+    "collection": "123 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2018,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 22,
+    "title": "Article 15",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Crime|Drama",
+    "director": "Anubhav Sinha",
+    "actors": [
+      "Ayushmann Khurrana"
+    ],
+    "plot": "Article 15 - IPS officer investigates caste-based crimes in rural India",
+    "budget": "30 Cr",
+    "collection": "65 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2019,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 23,
+    "title": "Stree",
+    "year": 2018,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Horror|Comedy",
+    "director": "Amar Kaushik",
+    "actors": [
+      "Rajkummar Rao",
+      "Shraddha Kapoor"
+    ],
+    "plot": "Stree - Town terrorized by a woman ghost who abducts men",
+    "budget": "25 Cr",
+    "collection": "130 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2018,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 24,
+    "title": "Udta Punjab",
+    "year": 2016,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Crime|Drama",
+    "director": "Abhishek Chaubey",
+    "actors": [
+      "Shahid Kapoor",
+      "Alia Bhatt",
+      "Kareena Kapoor"
+    ],
+    "plot": "Udta Punjab - Drug epidemic grips Punjab across different lives",
+    "budget": "42 Cr",
+    "collection": "60 Cr",
+    "imdb_rating": 7.7,
+    "release_year": 2016,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 25,
+    "title": "Pink",
+    "year": 2016,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Thriller",
+    "director": "Aniruddha Roy Chowdhury",
+    "actors": [
+      "Amitabh Bachchan",
+      "Taapsee Pannu"
+    ],
+    "plot": "Pink - Lawyer defends three women accused of assault",
+    "budget": "22 Cr",
+    "collection": "21 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2016,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 26,
+    "title": "Badhaai Ho",
+    "year": 2018,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Amit Sharma",
+    "actors": [
+      "Ayushmann Khurrana",
+      "Neena Gupta"
+    ],
+    "plot": "Badhaai Ho - Family chaos when middle-aged parents announce pregnancy",
+    "budget": "29 Cr",
+    "collection": "137 Cr",
+    "imdb_rating": 7.9,
+    "release_year": 2018,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 27,
+    "title": "Bhaag Milkha Bhaag",
+    "year": 2013,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Sports",
+    "director": "Rakeysh Omprakash Mehra",
+    "actors": [
+      "Farhan Akhtar"
+    ],
+    "plot": "Bhaag Milkha Bhaag - Biopic of legendary Indian sprinter Milkha Singh",
+    "budget": "35 Cr",
+    "collection": "100 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2013,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 28,
+    "title": "Swades",
+    "year": 2004,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama",
+    "director": "Ashutosh Gowariker",
+    "actors": [
+      "Shah Rukh Khan"
+    ],
+    "plot": "Swades - NRI returns to transform his childhood village",
+    "budget": "22 Cr",
+    "collection": "24 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2004,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 29,
+    "title": "Munna Bhai M.B.B.S.",
+    "year": 2003,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Rajkumar Hirani",
+    "actors": [
+      "Sanjay Dutt",
+      "Arshad Warsi"
+    ],
+    "plot": "Munna Bhai M.B.B.S. - Gangster poses as medical student to please his father",
+    "budget": "7 Cr",
+    "collection": "42 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2003,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 30,
+    "title": "Lage Raho Munna Bhai",
+    "year": 2006,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Rajkumar Hirani",
+    "actors": [
+      "Sanjay Dutt",
+      "Vidya Balan"
+    ],
+    "plot": "Lage Raho Munna Bhai - Gangster uses Gandhigiri to solve problems",
+    "budget": "28 Cr",
+    "collection": "130 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2006,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 31,
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Zoya Akhtar",
+    "actors": [
+      "Hrithik Roshan",
+      "Farhan Akhtar",
+      "Abhay Deol"
+    ],
+    "plot": "Zindagi Na Milegi Dobara - Three friends on a bachelor trip across Spain",
+    "budget": "41 Cr",
+    "collection": "90 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2011,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 32,
+    "title": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Comedy",
+    "director": "Ayan Mukerji",
+    "actors": [
+      "Ranbir Kapoor",
+      "Deepika Padukone"
+    ],
+    "plot": "Yeh Jawaani Hai Deewani - Free-spirited man reconnects with his college crush",
+    "budget": "45 Cr",
+    "collection": "190 Cr",
+    "imdb_rating": 7.2,
+    "release_year": 2013,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 33,
+    "title": "Hera Pheri",
+    "year": 2000,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Crime",
+    "director": "Priyadarshan",
+    "actors": [
+      "Akshay Kumar",
+      "Sunil Shetty",
+      "Paresh Rawal"
+    ],
+    "plot": "Hera Pheri - Three tenants stumble into a kidnapping ransom scheme",
+    "budget": "7 Cr",
+    "collection": "25 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2000,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 34,
+    "title": "Chhichhore",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Nitesh Tiwari",
+    "actors": [
+      "Sushant Singh Rajput",
+      "Shraddha Kapoor"
+    ],
+    "plot": "Chhichhore - Father shares college memories to inspire injured son",
+    "budget": "56 Cr",
+    "collection": "215 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2019,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 35,
+    "title": "Haider",
+    "year": 2014,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Thriller",
+    "director": "Vishal Bhardwaj",
+    "actors": [
+      "Shahid Kapoor",
+      "Tabu"
+    ],
+    "plot": "Haider - Hamlet adaptation set in conflict-torn Kashmir",
+    "budget": "28 Cr",
+    "collection": "56 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2014,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 36,
+    "title": "Padmaavat",
+    "year": 2018,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|History",
+    "director": "Sanjay Leela Bhansali",
+    "actors": [
+      "Deepika Padukone",
+      "Ranveer Singh"
+    ],
+    "plot": "Padmaavat - Rajput queen chooses death over surrender to invader",
+    "budget": "190 Cr",
+    "collection": "300 Cr",
+    "imdb_rating": 7.0,
+    "release_year": 2018,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 37,
+    "title": "Kai Po Che",
+    "year": 2013,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama",
+    "director": "Abhishek Kapoor",
+    "actors": [
+      "Sushant Singh Rajput",
+      "Rajkummar Rao"
+    ],
+    "plot": "Kai Po Che - Three friends affected by earthquake and communal riots",
+    "budget": "25 Cr",
+    "collection": "33 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2013,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 38,
+    "title": "Super 30",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Drama",
+    "director": "Vikas Bahl",
+    "actors": [
+      "Hrithik Roshan"
+    ],
+    "plot": "Super 30 - Math teacher coaches underprivileged students for IIT entrance",
+    "budget": "50 Cr",
+    "collection": "208 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2019,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 39,
+    "title": "Pathaan",
+    "year": 2023,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Siddharth Anand",
+    "actors": [
+      "Shah Rukh Khan",
+      "Deepika Padukone",
+      "John Abraham"
+    ],
+    "plot": "Pathaan - RAW agent thwarts bio-weapon terror attack on India",
+    "budget": "250 Cr",
+    "collection": "1050 Cr",
+    "imdb_rating": 6.5,
+    "release_year": 2023,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 40,
+    "title": "Jawan",
+    "year": 2023,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Atlee",
+    "actors": [
+      "Shah Rukh Khan",
+      "Nayanthara"
+    ],
+    "plot": "Jawan - Vigilante jailer fights corruption for justice",
+    "budget": "300 Cr",
+    "collection": "1100 Cr",
+    "imdb_rating": 7.1,
+    "release_year": 2023,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 41,
+    "title": "Animal",
+    "year": 2023,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Crime",
+    "director": "Sandeep Reddy Vanga",
+    "actors": [
+      "Ranbir Kapoor",
+      "Anil Kapoor"
+    ],
+    "plot": "Animal - Son's violent obsession to protect his industrialist father",
+    "budget": "165 Cr",
+    "collection": "900 Cr",
+    "imdb_rating": 6.2,
+    "release_year": 2023,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 42,
+    "title": "12th Fail",
+    "year": 2023,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Drama",
+    "director": "Vidhu Vinod Chopra",
+    "actors": [
+      "Vikrant Massey"
+    ],
+    "plot": "12th Fail - Village boy overcomes failures to crack UPSC exam",
+    "budget": "20 Cr",
+    "collection": "60 Cr",
+    "imdb_rating": 9.2,
+    "release_year": 2023,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 43,
+    "title": "Gadar: Ek Prem Katha",
+    "year": 2001,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Romance",
+    "director": "Anil Sharma",
+    "actors": [
+      "Sunny Deol",
+      "Ameesha Patel"
+    ],
+    "plot": "Gadar: Ek Prem Katha - Man crosses border into Pakistan to rescue his wife",
+    "budget": "15 Cr",
+    "collection": "65 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2001,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 44,
+    "title": "Rockstar",
+    "year": 2011,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Music",
+    "director": "Imtiaz Ali",
+    "actors": [
+      "Ranbir Kapoor",
+      "Nargis Fakhri"
+    ],
+    "plot": "Rockstar - Aspiring musician finds fame through heartbreak",
+    "budget": "36 Cr",
+    "collection": "69 Cr",
+    "imdb_rating": 7.7,
+    "release_year": 2011,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 45,
+    "title": "Tamasha",
+    "year": 2015,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Drama",
+    "director": "Imtiaz Ali",
+    "actors": [
+      "Ranbir Kapoor",
+      "Deepika Padukone"
+    ],
+    "plot": "Tamasha - Man torn between corporate life and storytelling passion",
+    "budget": "60 Cr",
+    "collection": "68 Cr",
+    "imdb_rating": 7.4,
+    "release_year": 2015,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 46,
+    "title": "Highway",
+    "year": 2014,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Romance",
+    "director": "Imtiaz Ali",
+    "actors": [
+      "Alia Bhatt",
+      "Randeep Hooda"
+    ],
+    "plot": "Highway - Kidnapped girl finds freedom with her captor on a journey",
+    "budget": "18 Cr",
+    "collection": "17 Cr",
+    "imdb_rating": 7.6,
+    "release_year": 2014,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 47,
+    "title": "Kapoor and Sons",
+    "year": 2016,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Family",
+    "director": "Shakun Batra",
+    "actors": [
+      "Sidharth Malhotra",
+      "Alia Bhatt",
+      "Fawad Khan"
+    ],
+    "plot": "Kapoor and Sons - Dysfunctional family reunites for ailing grandfather",
+    "budget": "28 Cr",
+    "collection": "72 Cr",
+    "imdb_rating": 7.7,
+    "release_year": 2016,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 48,
+    "title": "Wake Up Sid",
+    "year": 2009,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Romance",
+    "director": "Ayan Mukerji",
+    "actors": [
+      "Ranbir Kapoor",
+      "Konkona Sen"
+    ],
+    "plot": "Wake Up Sid - Lazy rich boy learns responsibility after befriending a writer",
+    "budget": "20 Cr",
+    "collection": "28 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2009,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 49,
+    "title": "2 States",
+    "year": 2014,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Comedy",
+    "director": "Abhishek Varman",
+    "actors": [
+      "Arjun Kapoor",
+      "Alia Bhatt"
+    ],
+    "plot": "2 States - Couple navigates cross-cultural family drama to marry",
+    "budget": "36 Cr",
+    "collection": "104 Cr",
+    "imdb_rating": 7.1,
+    "release_year": 2014,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 50,
+    "title": "Kesari",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|War",
+    "director": "Anurag Singh",
+    "actors": [
+      "Akshay Kumar"
+    ],
+    "plot": "Kesari - 21 Sikh soldiers fight 10000 Afghan invaders at Saragarhi",
+    "budget": "150 Cr",
+    "collection": "207 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2019,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 51,
+    "title": "Mission Mangal",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Biography",
+    "director": "Jagan Shakti",
+    "actors": [
+      "Akshay Kumar",
+      "Vidya Balan"
+    ],
+    "plot": "Mission Mangal - ISRO scientists launch India Mars mission on a shoestring budget",
+    "budget": "28 Cr",
+    "collection": "290 Cr",
+    "imdb_rating": 6.5,
+    "release_year": 2019,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 52,
+    "title": "Bhool Bhulaiyaa",
+    "year": 2007,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Horror",
+    "director": "Priyadarshan",
+    "actors": [
+      "Akshay Kumar",
+      "Vidya Balan"
+    ],
+    "plot": "Bhool Bhulaiyaa - Psychiatrist investigates haunting in a royal mansion",
+    "budget": "20 Cr",
+    "collection": "46 Cr",
+    "imdb_rating": 7.4,
+    "release_year": 2007,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 53,
+    "title": "Dabangg",
+    "year": 2010,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Comedy",
+    "director": "Abhinav Kashyap",
+    "actors": [
+      "Salman Khan",
+      "Sonakshi Sinha"
+    ],
+    "plot": "Dabangg - Fearless corrupt cop takes on local gangster",
+    "budget": "42 Cr",
+    "collection": "214 Cr",
+    "imdb_rating": 5.7,
+    "release_year": 2010,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 54,
+    "title": "Ek Tha Tiger",
+    "year": 2012,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Kabir Khan",
+    "actors": [
+      "Salman Khan",
+      "Katrina Kaif"
+    ],
+    "plot": "Ek Tha Tiger - Indian spy falls in love with a Pakistani spy",
+    "budget": "75 Cr",
+    "collection": "198 Cr",
+    "imdb_rating": 5.2,
+    "release_year": 2012,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 55,
+    "title": "Dhoom",
+    "year": 2004,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Sanjay Gadhvi",
+    "actors": [
+      "Abhishek Bachchan",
+      "John Abraham",
+      "Uday Chopra"
+    ],
+    "plot": "Dhoom - Cops chase a gang of bike-riding thieves across India",
+    "budget": "18 Cr",
+    "collection": "31 Cr",
+    "imdb_rating": 6.5,
+    "release_year": 2004,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 56,
+    "title": "War",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Siddharth Anand",
+    "actors": [
+      "Hrithik Roshan",
+      "Tiger Shroff"
+    ],
+    "plot": "War - Indian agent hunts his rogue mentor across the globe",
+    "budget": "150 Cr",
+    "collection": "475 Cr",
+    "imdb_rating": 6.2,
+    "release_year": 2019,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 57,
+    "title": "Singham",
+    "year": 2011,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Rohit Shetty",
+    "actors": [
+      "Ajay Devgn",
+      "Kajal Aggarwal"
+    ],
+    "plot": "Singham - Honest cop takes on a powerful politician and gangster",
+    "budget": "40 Cr",
+    "collection": "100 Cr",
+    "imdb_rating": 6.9,
+    "release_year": 2011,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 58,
+    "title": "Don",
+    "year": 2006,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Crime",
+    "director": "Farhan Akhtar",
+    "actors": [
+      "Shah Rukh Khan",
+      "Priyanka Chopra"
+    ],
+    "plot": "Don - Lookalike replaces a drug lord to bring down his empire",
+    "budget": "40 Cr",
+    "collection": "59 Cr",
+    "imdb_rating": 7.2,
+    "release_year": 2006,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 59,
+    "title": "Golmaal",
+    "year": 2006,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy",
+    "director": "Rohit Shetty",
+    "actors": [
+      "Ajay Devgn",
+      "Arshad Warsi",
+      "Sharman Joshi"
+    ],
+    "plot": "Golmaal - Four misfits trick a blind couple and face consequences",
+    "budget": "12 Cr",
+    "collection": "33 Cr",
+    "imdb_rating": 7.0,
+    "release_year": 2006,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 60,
+    "title": "Pushpa The Rise",
+    "year": 2021,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Sukumar",
+    "actors": [
+      "Allu Arjun",
+      "Rashmika Mandanna"
+    ],
+    "plot": "Pushpa The Rise - Red sandalwood smuggler rises against corrupt officials",
+    "budget": "200 Cr",
+    "collection": "365 Cr",
+    "imdb_rating": 7.6,
+    "release_year": 2021,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 61,
+    "title": "Black",
+    "year": 2005,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama",
+    "director": "Sanjay Leela Bhansali",
+    "actors": [
+      "Amitabh Bachchan",
+      "Rani Mukerji"
+    ],
+    "plot": "Black - Teacher transforms a deaf-blind girl through determination",
+    "budget": "15 Cr",
+    "collection": "20 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2005,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 62,
+    "title": "Guru",
+    "year": 2007,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Drama",
+    "director": "Mani Ratnam",
+    "actors": [
+      "Abhishek Bachchan",
+      "Aishwarya Rai"
+    ],
+    "plot": "Guru - Village boy becomes India biggest business tycoon",
+    "budget": "32 Cr",
+    "collection": "48 Cr",
+    "imdb_rating": 7.6,
+    "release_year": 2007,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 63,
+    "title": "Taal",
+    "year": 1999,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Drama",
+    "director": "Subhash Ghai",
+    "actors": [
+      "Aishwarya Rai",
+      "Akshaye Khanna"
+    ],
+    "plot": "Taal - Musical love story between a singer and a rich boy",
+    "budget": "25 Cr",
+    "collection": "36 Cr",
+    "imdb_rating": 7.0,
+    "release_year": 1999,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 64,
+    "title": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Drama",
+    "director": "Sanjay Leela Bhansali",
+    "actors": [
+      "Salman Khan",
+      "Aishwarya Rai",
+      "Ajay Devgn"
+    ],
+    "plot": "Hum Dil De Chuke Sanam - Husband helps wife reunite with the man she truly loves",
+    "budget": "25 Cr",
+    "collection": "44 Cr",
+    "imdb_rating": 7.2,
+    "release_year": 1999,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 65,
+    "title": "Ghajini",
+    "year": 2008,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "A.R. Murugadoss",
+    "actors": [
+      "Aamir Khan",
+      "Asin"
+    ],
+    "plot": "Ghajini - Amnesiac man hunts his girlfriends killer using notes and tattoos",
+    "budget": "80 Cr",
+    "collection": "114 Cr",
+    "imdb_rating": 7.1,
+    "release_year": 2008,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 66,
+    "title": "Veer Zaara",
+    "year": 2004,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Drama",
+    "director": "Yash Chopra",
+    "actors": [
+      "Shah Rukh Khan",
+      "Preity Zinta"
+    ],
+    "plot": "Veer Zaara - Indian pilot and Pakistani woman separated by politics reunite",
+    "budget": "25 Cr",
+    "collection": "42 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2004,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 67,
+    "title": "Kuch Kuch Hota Hai",
+    "year": 1998,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Comedy",
+    "director": "Karan Johar",
+    "actors": [
+      "Shah Rukh Khan",
+      "Kajol",
+      "Rani Mukerji"
+    ],
+    "plot": "Kuch Kuch Hota Hai - Widower reconnects with college best friend years later",
+    "budget": "15 Cr",
+    "collection": "48 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 1998,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 68,
+    "title": "Dhoom 3",
+    "year": 2013,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Vijay Krishna Acharya",
+    "actors": [
+      "Aamir Khan",
+      "Abhishek Bachchan",
+      "Katrina Kaif"
+    ],
+    "plot": "Dhoom 3 - Chicago circus performer plots revenge against a bank",
+    "budget": "125 Cr",
+    "collection": "285 Cr",
+    "imdb_rating": 5.5,
+    "release_year": 2013,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 69,
+    "title": "Wazir",
+    "year": 2016,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Drama",
+    "director": "Bejoy Nambiar",
+    "actors": [
+      "Amitabh Bachchan",
+      "Farhan Akhtar"
+    ],
+    "plot": "Wazir - Grieving cop and wheelchair-bound chess master unite for justice",
+    "budget": "36 Cr",
+    "collection": "60 Cr",
+    "imdb_rating": 7.1,
+    "release_year": 2016,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 70,
+    "title": "Thappad",
+    "year": 2020,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama",
+    "director": "Anubhav Sinha",
+    "actors": [
+      "Taapsee Pannu"
+    ],
+    "plot": "Thappad - Woman leaves husband after a public slap",
+    "budget": "24 Cr",
+    "collection": "30 Cr",
+    "imdb_rating": 7.6,
+    "release_year": 2020,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 71,
+    "title": "Mulk",
+    "year": 2018,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Thriller",
+    "director": "Anubhav Sinha",
+    "actors": [
+      "Rishi Kapoor",
+      "Taapsee Pannu"
+    ],
+    "plot": "Mulk - Muslim family fights terrorism accusation in court",
+    "budget": "25 Cr",
+    "collection": "30 Cr",
+    "imdb_rating": 7.9,
+    "release_year": 2018,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 72,
+    "title": "Airlift",
+    "year": 2016,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Thriller",
+    "director": "Raja Krishna Menon",
+    "actors": [
+      "Akshay Kumar"
+    ],
+    "plot": "Airlift - Businessman evacuates Indians from Kuwait during Iraq invasion",
+    "budget": "32 Cr",
+    "collection": "128 Cr",
+    "imdb_rating": 7.9,
+    "release_year": 2016,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 73,
+    "title": "Toilet Ek Prem Katha",
+    "year": 2017,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Shree Narayan Singh",
+    "actors": [
+      "Akshay Kumar",
+      "Bhumi Pednekar"
+    ],
+    "plot": "Toilet Ek Prem Katha - Bride demands a toilet causes a social revolution",
+    "budget": "24 Cr",
+    "collection": "134 Cr",
+    "imdb_rating": 6.9,
+    "release_year": 2017,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 74,
+    "title": "Badla",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Mystery",
+    "director": "Sujoy Ghosh",
+    "actors": [
+      "Amitabh Bachchan",
+      "Taapsee Pannu"
+    ],
+    "plot": "Badla - Businesswoman hires lawyer to defend herself in murder case",
+    "budget": "20 Cr",
+    "collection": "88 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2019,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 75,
+    "title": "Singh Is Kinng",
+    "year": 2008,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Action",
+    "director": "Anees Bazmee",
+    "actors": [
+      "Akshay Kumar",
+      "Katrina Kaif"
+    ],
+    "plot": "Singh Is Kinng - Village simpleton accidentally becomes underworld kingpin",
+    "budget": "65 Cr",
+    "collection": "98 Cr",
+    "imdb_rating": 5.3,
+    "release_year": 2008,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 76,
+    "title": "Bhool Bhulaiyaa 2",
+    "year": 2022,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Horror",
+    "director": "Anees Bazmee",
+    "actors": [
+      "Kartik Aaryan",
+      "Kiara Advani"
+    ],
+    "plot": "Bhool Bhulaiyaa 2 - Man pretends to be ghostbuster in a haunted mansion",
+    "budget": "70 Cr",
+    "collection": "266 Cr",
+    "imdb_rating": 5.7,
+    "release_year": 2022,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 77,
+    "title": "Drishyam 2",
+    "year": 2022,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Crime",
+    "director": "Abhishek Pathak",
+    "actors": [
+      "Ajay Devgn",
+      "Tabu"
+    ],
+    "plot": "Drishyam 2 - Family man faces new threats as buried secrets resurface",
+    "budget": "50 Cr",
+    "collection": "240 Cr",
+    "imdb_rating": 7.4,
+    "release_year": 2022,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 78,
+    "title": "Jai Bhim",
+    "year": 2021,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Legal",
+    "director": "T.J. Gnanavel",
+    "actors": [
+      "Suriya"
+    ],
+    "plot": "Jai Bhim - Lawyer fights for a tribal mans wrongful imprisonment",
+    "budget": "15 Cr",
+    "collection": "45 Cr",
+    "imdb_rating": 8.8,
+    "release_year": 2021,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 79,
+    "title": "Shershaah",
+    "year": 2021,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|War",
+    "director": "Vishnuvardhan",
+    "actors": [
+      "Sidharth Malhotra",
+      "Kiara Advani"
+    ],
+    "plot": "Shershaah - Biopic of Kargil war hero Captain Vikram Batra",
+    "budget": "50 Cr",
+    "collection": "OTT",
+    "imdb_rating": 8.4,
+    "release_year": 2021,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 80,
+    "title": "The Kashmir Files",
+    "year": 2022,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|History",
+    "director": "Vivek Agnihotri",
+    "actors": [
+      "Anupam Kher",
+      "Mithun Chakraborty"
+    ],
+    "plot": "The Kashmir Files - Exodus of Kashmiri Pandits from the valley in 1990",
+    "budget": "15 Cr",
+    "collection": "340 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2022,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 81,
+    "title": "Gangubai Kathiawadi",
+    "year": 2022,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Crime",
+    "director": "Sanjay Leela Bhansali",
+    "actors": [
+      "Alia Bhatt"
+    ],
+    "plot": "Gangubai Kathiawadi - Young woman becomes powerful madam of Mumbai red-light district",
+    "budget": "100 Cr",
+    "collection": "210 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2022,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 82,
+    "title": "Rocky Aur Rani Kii Prem Kahaani",
+    "year": 2023,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Comedy",
+    "director": "Karan Johar",
+    "actors": [
+      "Ranveer Singh",
+      "Alia Bhatt"
+    ],
+    "plot": "Rocky Aur Rani Kii Prem Kahaani - Couple from contrasting families navigates cultural clash",
+    "budget": "170 Cr",
+    "collection": "350 Cr",
+    "imdb_rating": 6.3,
+    "release_year": 2023,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 83,
+    "title": "Fighter",
+    "year": 2024,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Siddharth Anand",
+    "actors": [
+      "Hrithik Roshan",
+      "Deepika Padukone"
+    ],
+    "plot": "Fighter - IAF pilots defend India from aerial terror attacks",
+    "budget": "250 Cr",
+    "collection": "350 Cr",
+    "imdb_rating": 5.8,
+    "release_year": 2024,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 84,
+    "title": "Stree 2",
+    "year": 2024,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Horror|Comedy",
+    "director": "Amar Kaushik",
+    "actors": [
+      "Rajkummar Rao",
+      "Shraddha Kapoor"
+    ],
+    "plot": "Stree 2 - Town faces new supernatural threat from a headless entity",
+    "budget": "60 Cr",
+    "collection": "850 Cr",
+    "imdb_rating": 7.3,
+    "release_year": 2024,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 85,
+    "title": "OMG 2",
+    "year": 2023,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Amit Rai",
+    "actors": [
+      "Akshay Kumar",
+      "Pankaj Tripathi"
+    ],
+    "plot": "OMG 2 - Father fights for sex education in school curriculum",
+    "budget": "40 Cr",
+    "collection": "210 Cr",
+    "imdb_rating": 8.0,
+    "release_year": 2023,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 86,
+    "title": "Sam Bahadur",
+    "year": 2023,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|War",
+    "director": "Meghna Gulzar",
+    "actors": [
+      "Vicky Kaushal"
+    ],
+    "plot": "Sam Bahadur - Biopic of legendary Indian Field Marshal Sam Manekshaw",
+    "budget": "70 Cr",
+    "collection": "85 Cr",
+    "imdb_rating": 7.4,
+    "release_year": 2023,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 87,
+    "title": "Baahubali The Beginning",
+    "year": 2015,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Fantasy",
+    "director": "S.S. Rajamouli",
+    "actors": [
+      "Prabhas",
+      "Rana Daggubati"
+    ],
+    "plot": "Baahubali The Beginning - Young man discovers royal origins and fights for throne",
+    "budget": "180 Cr",
+    "collection": "650 Cr",
+    "imdb_rating": 8.0,
+    "release_year": 2015,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 88,
+    "title": "Baahubali 2 The Conclusion",
+    "year": 2017,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Fantasy",
+    "director": "S.S. Rajamouli",
+    "actors": [
+      "Prabhas",
+      "Rana Daggubati"
+    ],
+    "plot": "Baahubali 2 The Conclusion - Warrior king battles treacherous cousin for rightful throne",
+    "budget": "250 Cr",
+    "collection": "1810 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2017,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 89,
+    "title": "Vikram",
+    "year": 2022,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Lokesh Kanagaraj",
+    "actors": [
+      "Kamal Haasan",
+      "Vijay Sethupathi",
+      "Fahadh Faasil"
+    ],
+    "plot": "Vikram - Retired agent hunts masked vigilantes linked to drug syndicate",
+    "budget": "150 Cr",
+    "collection": "410 Cr",
+    "imdb_rating": 8.4,
+    "release_year": 2022,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 90,
+    "title": "Master",
+    "year": 2021,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Lokesh Kanagaraj",
+    "actors": [
+      "Vijay",
+      "Vijay Sethupathi"
+    ],
+    "plot": "Master - College professor takes on gangster running juvenile crime ring",
+    "budget": "100 Cr",
+    "collection": "240 Cr",
+    "imdb_rating": 6.8,
+    "release_year": 2021,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 91,
+    "title": "Ponniyin Selvan Part 1",
+    "year": 2022,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Drama|History",
+    "director": "Mani Ratnam",
+    "actors": [
+      "Vikram",
+      "Aishwarya Rai"
+    ],
+    "plot": "Ponniyin Selvan Part 1 - Chola prince navigates political conspiracy for the throne",
+    "budget": "500 Cr",
+    "collection": "500 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2022,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 92,
+    "title": "Kaithi",
+    "year": 2019,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Lokesh Kanagaraj",
+    "actors": [
+      "Karthi"
+    ],
+    "plot": "Kaithi - Ex-convict helps cops fight drug lords in one night",
+    "budget": "25 Cr",
+    "collection": "102 Cr",
+    "imdb_rating": 8.5,
+    "release_year": 2019,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 93,
+    "title": "Ratsasan",
+    "year": 2018,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Thriller|Crime",
+    "director": "Ram Kumar",
+    "actors": [
+      "Vishnu Vishal"
+    ],
+    "plot": "Ratsasan - Aspiring filmmaker turned cop hunts a serial killer",
+    "budget": "8 Cr",
+    "collection": "27 Cr",
+    "imdb_rating": 8.5,
+    "release_year": 2018,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 94,
+    "title": "Super Deluxe",
+    "year": 2019,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Drama|Comedy",
+    "director": "Thiagarajan Kumararaja",
+    "actors": [
+      "Vijay Sethupathi",
+      "Fahadh Faasil"
+    ],
+    "plot": "Super Deluxe - Four interconnected stories unfold in one chaotic day",
+    "budget": "20 Cr",
+    "collection": "25 Cr",
+    "imdb_rating": 8.4,
+    "release_year": 2019,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 95,
+    "title": "96",
+    "year": 2018,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Romance|Drama",
+    "director": "C. Prem Kumar",
+    "actors": [
+      "Vijay Sethupathi",
+      "Trisha"
+    ],
+    "plot": "96 - High school sweethearts reunite after 22 years apart",
+    "budget": "4 Cr",
+    "collection": "60 Cr",
+    "imdb_rating": 8.5,
+    "release_year": 2018,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 96,
+    "title": "Asuran",
+    "year": 2019,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Drama|Action",
+    "director": "Vetrimaaran",
+    "actors": [
+      "Dhanush"
+    ],
+    "plot": "Asuran - Father protects son from caste-based violence in village",
+    "budget": "16 Cr",
+    "collection": "100 Cr",
+    "imdb_rating": 8.4,
+    "release_year": 2019,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 97,
+    "title": "Soorarai Pottru",
+    "year": 2020,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Biography|Drama",
+    "director": "Sudha Kongara",
+    "actors": [
+      "Suriya"
+    ],
+    "plot": "Soorarai Pottru - Man fights to launch affordable airline for common people",
+    "budget": "70 Cr",
+    "collection": "OTT",
+    "imdb_rating": 8.7,
+    "release_year": 2020,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 98,
+    "title": "Karnan",
+    "year": 2021,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Drama|Action",
+    "director": "Mari Selvaraj",
+    "actors": [
+      "Dhanush"
+    ],
+    "plot": "Karnan - Village youth leads revolt for a bus stop against oppression",
+    "budget": "25 Cr",
+    "collection": "75 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2021,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 99,
+    "title": "Jailer",
+    "year": 2023,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Comedy",
+    "director": "Nelson",
+    "actors": [
+      "Rajinikanth",
+      "Mohanlal"
+    ],
+    "plot": "Jailer - Retired jailer goes after drug cartel to avenge his son",
+    "budget": "200 Cr",
+    "collection": "600 Cr",
+    "imdb_rating": 6.9,
+    "release_year": 2023,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 100,
+    "title": "Leo",
+    "year": 2023,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Lokesh Kanagaraj",
+    "actors": [
+      "Vijay"
+    ],
+    "plot": "Leo - Cafe owner with violent past drawn back into underworld",
+    "budget": "200 Cr",
+    "collection": "550 Cr",
+    "imdb_rating": 5.8,
+    "release_year": 2023,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 101,
+    "title": "Mersal",
+    "year": 2017,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Atlee",
+    "actors": [
+      "Vijay"
+    ],
+    "plot": "Mersal - Doctor duo fights against corporate medical corruption",
+    "budget": "120 Cr",
+    "collection": "260 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2017,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 102,
+    "title": "Thani Oruvan",
+    "year": 2015,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Thriller|Action",
+    "director": "Mohan Raja",
+    "actors": [
+      "Jayam Ravi",
+      "Arvind Swamy"
+    ],
+    "plot": "Thani Oruvan - Honest cop battles a brilliant pharmaceutical villain",
+    "budget": "22 Cr",
+    "collection": "55 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2015,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 103,
+    "title": "Kabali",
+    "year": 2016,
+    "language": "Tamil",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Pa. Ranjith",
+    "actors": [
+      "Rajinikanth"
+    ],
+    "plot": "Kabali - Gangster returns from prison seeking his lost family",
+    "budget": "120 Cr",
+    "collection": "205 Cr",
+    "imdb_rating": 5.8,
+    "release_year": 2016,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 104,
+    "title": "RRR",
+    "year": 2022,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "S.S. Rajamouli",
+    "actors": [
+      "Ram Charan",
+      "NTR Jr."
+    ],
+    "plot": "RRR - Two freedom fighters unite against British colonial rule",
+    "budget": "550 Cr",
+    "collection": "1200 Cr",
+    "imdb_rating": 8.0,
+    "release_year": 2022,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 105,
+    "title": "Eega",
+    "year": 2012,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Fantasy|Thriller",
+    "director": "S.S. Rajamouli",
+    "actors": [
+      "Nani",
+      "Samantha"
+    ],
+    "plot": "Eega - Murdered man reincarnates as a housefly to take revenge",
+    "budget": "30 Cr",
+    "collection": "130 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2012,
+    "primary_genre": "Fantasy"
+  },
+  {
+    "movie_id": 106,
+    "title": "Magadheera",
+    "year": 2009,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Action|Fantasy",
+    "director": "S.S. Rajamouli",
+    "actors": [
+      "Ram Charan",
+      "Kajal Aggarwal"
+    ],
+    "plot": "Magadheera - Warrior reincarnates to save his love across centuries",
+    "budget": "35 Cr",
+    "collection": "150 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2009,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 107,
+    "title": "Ala Vaikunthapurramuloo",
+    "year": 2020,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Action|Comedy",
+    "director": "Trivikram",
+    "actors": [
+      "Allu Arjun",
+      "Pooja Hegde"
+    ],
+    "plot": "Ala Vaikunthapurramuloo - Man switched at birth discovers his true wealthy family",
+    "budget": "100 Cr",
+    "collection": "265 Cr",
+    "imdb_rating": 7.3,
+    "release_year": 2020,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 108,
+    "title": "Rangasthalam",
+    "year": 2018,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Drama|Action",
+    "director": "Sukumar",
+    "actors": [
+      "Ram Charan",
+      "Samantha"
+    ],
+    "plot": "Rangasthalam - Hearing-impaired man fights oppressive village president",
+    "budget": "60 Cr",
+    "collection": "216 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2018,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 109,
+    "title": "Jersey",
+    "year": 2019,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Sports|Drama",
+    "director": "Gowtam Tinnanuri",
+    "actors": [
+      "Nani",
+      "Shraddha Srinath"
+    ],
+    "plot": "Jersey - Failed cricketer attempts comeback at 36 for his son",
+    "budget": "15 Cr",
+    "collection": "65 Cr",
+    "imdb_rating": 8.6,
+    "release_year": 2019,
+    "primary_genre": "Sports"
+  },
+  {
+    "movie_id": 110,
+    "title": "Mahanati",
+    "year": 2018,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Biography|Drama",
+    "director": "Nag Ashwin",
+    "actors": [
+      "Keerthy Suresh"
+    ],
+    "plot": "Mahanati - Tragic life story of legendary actress Savitri",
+    "budget": "20 Cr",
+    "collection": "80 Cr",
+    "imdb_rating": 8.5,
+    "release_year": 2018,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 111,
+    "title": "Pokiri",
+    "year": 2006,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Puri Jagannadh",
+    "actors": [
+      "Mahesh Babu"
+    ],
+    "plot": "Pokiri - Undercover cop infiltrates crime syndicate",
+    "budget": "18 Cr",
+    "collection": "64 Cr",
+    "imdb_rating": 8.0,
+    "release_year": 2006,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 112,
+    "title": "Arjun Reddy",
+    "year": 2017,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Romance|Drama",
+    "director": "Sandeep Reddy Vanga",
+    "actors": [
+      "Vijay Deverakonda"
+    ],
+    "plot": "Arjun Reddy - Brilliant surgeon self-destructs after devastating breakup",
+    "budget": "5 Cr",
+    "collection": "51 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2017,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 113,
+    "title": "Pushpa 2 The Rule",
+    "year": 2024,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Sukumar",
+    "actors": [
+      "Allu Arjun",
+      "Rashmika Mandanna"
+    ],
+    "plot": "Pushpa 2 The Rule - Smuggler king expands empire against ruthless cop",
+    "budget": "400 Cr",
+    "collection": "1800 Cr",
+    "imdb_rating": 6.3,
+    "release_year": 2024,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 114,
+    "title": "Salaar",
+    "year": 2023,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Prashanth Neel",
+    "actors": [
+      "Prabhas"
+    ],
+    "plot": "Salaar - Man drawn into violent tribal power struggle",
+    "budget": "270 Cr",
+    "collection": "600 Cr",
+    "imdb_rating": 6.0,
+    "release_year": 2023,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 115,
+    "title": "Dookudu",
+    "year": 2011,
+    "language": "Telugu",
+    "country": "India",
+    "genres": "Action|Comedy",
+    "director": "Srinu Vaitla",
+    "actors": [
+      "Mahesh Babu"
+    ],
+    "plot": "Dookudu - NRI cop creates fake world to please his comatose father",
+    "budget": "30 Cr",
+    "collection": "75 Cr",
+    "imdb_rating": 7.3,
+    "release_year": 2011,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 116,
+    "title": "Drishyam",
+    "year": 2013,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Thriller|Drama",
+    "director": "Jeethu Joseph",
+    "actors": [
+      "Mohanlal"
+    ],
+    "plot": "Drishyam - Cable TV operator covers up a murder to protect his family",
+    "budget": "4 Cr",
+    "collection": "75 Cr",
+    "imdb_rating": 8.6,
+    "release_year": 2013,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 117,
+    "title": "Premam",
+    "year": 2015,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Romance|Comedy",
+    "director": "Alphonse Puthren",
+    "actors": [
+      "Nivin Pauly"
+    ],
+    "plot": "Premam - Three love stories across different phases of a mans life",
+    "budget": "4 Cr",
+    "collection": "43 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2015,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 118,
+    "title": "Bangalore Days",
+    "year": 2014,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Drama|Comedy",
+    "director": "Anjali Menon",
+    "actors": [
+      "Dulquer Salmaan",
+      "Nazriya Nazim",
+      "Nivin Pauly"
+    ],
+    "plot": "Bangalore Days - Three cousins chase dreams in Bangalore",
+    "budget": "6 Cr",
+    "collection": "51 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2014,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 119,
+    "title": "Kumbalangi Nights",
+    "year": 2019,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Drama|Comedy",
+    "director": "Madhu C. Narayanan",
+    "actors": [
+      "Shane Nigam",
+      "Fahadh Faasil"
+    ],
+    "plot": "Kumbalangi Nights - Four brothers navigate love and family in a fishing village",
+    "budget": "4 Cr",
+    "collection": "31 Cr",
+    "imdb_rating": 8.5,
+    "release_year": 2019,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 120,
+    "title": "Charlie",
+    "year": 2015,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Adventure|Romance",
+    "director": "Martin Prakkat",
+    "actors": [
+      "Dulquer Salmaan",
+      "Parvathy"
+    ],
+    "plot": "Charlie - Woman follows trail of a mysterious free-spirited traveler",
+    "budget": "7 Cr",
+    "collection": "30 Cr",
+    "imdb_rating": 7.9,
+    "release_year": 2015,
+    "primary_genre": "Adventure"
+  },
+  {
+    "movie_id": 121,
+    "title": "Lucifer",
+    "year": 2019,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Action|Political",
+    "director": "Prithviraj Sukumaran",
+    "actors": [
+      "Mohanlal",
+      "Prithviraj",
+      "Vivek Oberoi"
+    ],
+    "plot": "Lucifer - Enigmatic leader enters politics after mentors death",
+    "budget": "53 Cr",
+    "collection": "204 Cr",
+    "imdb_rating": 7.3,
+    "release_year": 2019,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 122,
+    "title": "Maheshinte Prathikaaram",
+    "year": 2016,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Comedy|Drama",
+    "director": "Dileesh Pothan",
+    "actors": [
+      "Fahadh Faasil"
+    ],
+    "plot": "Maheshinte Prathikaaram - Village photographer vows not to wear slippers until revenge",
+    "budget": "3 Cr",
+    "collection": "23 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2016,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 123,
+    "title": "Jallikattu",
+    "year": 2019,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Thriller|Drama",
+    "director": "Lijo Jose Pellissery",
+    "actors": [
+      "Antony Varghese"
+    ],
+    "plot": "Jallikattu - Escaped buffalo triggers chaos exposing villagers primal nature",
+    "budget": "5 Cr",
+    "collection": "10 Cr",
+    "imdb_rating": 7.7,
+    "release_year": 2019,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 124,
+    "title": "Virus",
+    "year": 2019,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Drama|Thriller",
+    "director": "Aashiq Abu",
+    "actors": [
+      "Parvathy",
+      "Revathi",
+      "Tovino Thomas"
+    ],
+    "plot": "Virus - Medical team battles deadly Nipah virus outbreak in Kerala",
+    "budget": "8 Cr",
+    "collection": "15 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2019,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 125,
+    "title": "KGF Chapter 1",
+    "year": 2018,
+    "language": "Kannada",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Prashanth Neel",
+    "actors": [
+      "Yash"
+    ],
+    "plot": "KGF Chapter 1 - Orphan rises to power in violent gold mining region",
+    "budget": "80 Cr",
+    "collection": "250 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2018,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 126,
+    "title": "KGF Chapter 2",
+    "year": 2022,
+    "language": "Kannada",
+    "country": "India",
+    "genres": "Action|Drama",
+    "director": "Prashanth Neel",
+    "actors": [
+      "Yash",
+      "Sanjay Dutt"
+    ],
+    "plot": "KGF Chapter 2 - Rocky battles government and new rival for gold empire",
+    "budget": "100 Cr",
+    "collection": "1200 Cr",
+    "imdb_rating": 8.4,
+    "release_year": 2022,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 127,
+    "title": "Kantara",
+    "year": 2022,
+    "language": "Kannada",
+    "country": "India",
+    "genres": "Action|Thriller",
+    "director": "Rishab Shetty",
+    "actors": [
+      "Rishab Shetty"
+    ],
+    "plot": "Kantara - Forest officer clashes with villagers protecting ancient traditions",
+    "budget": "16 Cr",
+    "collection": "400 Cr",
+    "imdb_rating": 8.5,
+    "release_year": 2022,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 128,
+    "title": "777 Charlie",
+    "year": 2022,
+    "language": "Kannada",
+    "country": "India",
+    "genres": "Drama|Adventure",
+    "director": "Kiranraj K",
+    "actors": [
+      "Rakshit Shetty"
+    ],
+    "plot": "777 Charlie - Lonely factory worker transformed by adopting a stray dog",
+    "budget": "30 Cr",
+    "collection": "83 Cr",
+    "imdb_rating": 8.7,
+    "release_year": 2022,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 129,
+    "title": "Kirik Party",
+    "year": 2016,
+    "language": "Kannada",
+    "country": "India",
+    "genres": "Comedy|Romance",
+    "director": "Rishab Shetty",
+    "actors": [
+      "Rakshit Shetty"
+    ],
+    "plot": "Kirik Party - Engineering students wild college life and first love",
+    "budget": "3 Cr",
+    "collection": "36 Cr",
+    "imdb_rating": 7.7,
+    "release_year": 2016,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 130,
+    "title": "Lucia",
+    "year": 2013,
+    "language": "Kannada",
+    "country": "India",
+    "genres": "Thriller|Drama",
+    "director": "Pawan Kumar",
+    "actors": [
+      "Sathish Neenasam"
+    ],
+    "plot": "Lucia - Usher uses dream pills blurring reality and fantasy",
+    "budget": "35 Lakhs",
+    "collection": "5 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2013,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 131,
+    "title": "Ulidavaru Kandanthe",
+    "year": 2014,
+    "language": "Kannada",
+    "country": "India",
+    "genres": "Crime|Thriller",
+    "director": "Rakshit Shetty",
+    "actors": [
+      "Rakshit Shetty"
+    ],
+    "plot": "Ulidavaru Kandanthe - Non-linear crime tale told from multiple perspectives",
+    "budget": "3 Cr",
+    "collection": "16 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2014,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 132,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Crime",
+    "director": "Frank Darabont",
+    "actors": [
+      "Tim Robbins",
+      "Morgan Freeman"
+    ],
+    "plot": "The Shawshank Redemption - Wrongly imprisoned man finds hope and freedom over decades",
+    "budget": "25M",
+    "collection": "58M",
+    "imdb_rating": 9.3,
+    "release_year": 1994,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 133,
+    "title": "The Godfather",
+    "year": 1972,
+    "language": "English",
+    "country": "USA",
+    "genres": "Crime|Drama",
+    "director": "Francis Ford Coppola",
+    "actors": [
+      "Marlon Brando",
+      "Al Pacino"
+    ],
+    "plot": "The Godfather - Aging patriarch transfers mafia empire to reluctant youngest son",
+    "budget": "6M",
+    "collection": "287M",
+    "imdb_rating": 9.2,
+    "release_year": 1972,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 134,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Crime",
+    "director": "Christopher Nolan",
+    "actors": [
+      "Christian Bale",
+      "Heath Ledger"
+    ],
+    "plot": "The Dark Knight - Batman faces anarchist Joker threatening to destroy Gotham",
+    "budget": "185M",
+    "collection": "1B",
+    "imdb_rating": 9.0,
+    "release_year": 2008,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 135,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "language": "English",
+    "country": "USA",
+    "genres": "Crime|Drama",
+    "director": "Quentin Tarantino",
+    "actors": [
+      "John Travolta",
+      "Samuel L. Jackson"
+    ],
+    "plot": "Pulp Fiction - Interwoven tales of crime in Los Angeles underworld",
+    "budget": "8M",
+    "collection": "214M",
+    "imdb_rating": 8.9,
+    "release_year": 1994,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 136,
+    "title": "Schindlers List",
+    "year": 1993,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Drama",
+    "director": "Steven Spielberg",
+    "actors": [
+      "Liam Neeson",
+      "Ralph Fiennes"
+    ],
+    "plot": "Schindlers List - Businessman saves thousand Jews during the Holocaust",
+    "budget": "22M",
+    "collection": "322M",
+    "imdb_rating": 9.0,
+    "release_year": 1993,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 137,
+    "title": "Fight Club",
+    "year": 1999,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Thriller",
+    "director": "David Fincher",
+    "actors": [
+      "Brad Pitt",
+      "Edward Norton"
+    ],
+    "plot": "Fight Club - Insomniac and soap salesman start an underground fight club",
+    "budget": "63M",
+    "collection": "101M",
+    "imdb_rating": 8.8,
+    "release_year": 1999,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 138,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Romance",
+    "director": "Robert Zemeckis",
+    "actors": [
+      "Tom Hanks",
+      "Robin Wright"
+    ],
+    "plot": "Forrest Gump - Simple man accidentally influences major historical events",
+    "budget": "55M",
+    "collection": "678M",
+    "imdb_rating": 8.8,
+    "release_year": 1994,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 139,
+    "title": "Inception",
+    "year": 2010,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "Christopher Nolan",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Tom Hardy"
+    ],
+    "plot": "Inception - Thief enters dreams to plant an idea in targets mind",
+    "budget": "160M",
+    "collection": "836M",
+    "imdb_rating": 8.8,
+    "release_year": 2010,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 140,
+    "title": "The Matrix",
+    "year": 1999,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "The Wachowskis",
+    "actors": [
+      "Keanu Reeves",
+      "Laurence Fishburne"
+    ],
+    "plot": "The Matrix - Hacker discovers reality is a simulated computer program",
+    "budget": "63M",
+    "collection": "467M",
+    "imdb_rating": 8.7,
+    "release_year": 1999,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 141,
+    "title": "Interstellar",
+    "year": 2014,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Drama",
+    "director": "Christopher Nolan",
+    "actors": [
+      "Matthew McConaughey",
+      "Anne Hathaway"
+    ],
+    "plot": "Interstellar - Astronauts travel through wormhole to find new habitable planet",
+    "budget": "165M",
+    "collection": "677M",
+    "imdb_rating": 8.7,
+    "release_year": 2014,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 142,
+    "title": "The Lord of the Rings The Fellowship",
+    "year": 2001,
+    "language": "English",
+    "country": "USA",
+    "genres": "Fantasy|Adventure",
+    "director": "Peter Jackson",
+    "actors": [
+      "Elijah Wood",
+      "Ian McKellen"
+    ],
+    "plot": "The Lord of the Rings The Fellowship - Hobbit embarks on epic quest to destroy an evil ring",
+    "budget": "93M",
+    "collection": "897M",
+    "imdb_rating": 8.8,
+    "release_year": 2001,
+    "primary_genre": "Fantasy"
+  },
+  {
+    "movie_id": 143,
+    "title": "The Lord of the Rings Return of the King",
+    "year": 2003,
+    "language": "English",
+    "country": "USA",
+    "genres": "Fantasy|Adventure",
+    "director": "Peter Jackson",
+    "actors": [
+      "Elijah Wood",
+      "Viggo Mortensen"
+    ],
+    "plot": "The Lord of the Rings Return of the King - Final battle for Middle-earth as ring nears destruction",
+    "budget": "94M",
+    "collection": "1.1B",
+    "imdb_rating": 9.0,
+    "release_year": 2003,
+    "primary_genre": "Fantasy"
+  },
+  {
+    "movie_id": 144,
+    "title": "Gladiator",
+    "year": 2000,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Drama",
+    "director": "Ridley Scott",
+    "actors": [
+      "Russell Crowe",
+      "Joaquin Phoenix"
+    ],
+    "plot": "Gladiator - Roman general turned gladiator seeks revenge against corrupt emperor",
+    "budget": "103M",
+    "collection": "460M",
+    "imdb_rating": 8.5,
+    "release_year": 2000,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 145,
+    "title": "Titanic",
+    "year": 1997,
+    "language": "English",
+    "country": "USA",
+    "genres": "Romance|Drama",
+    "director": "James Cameron",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Kate Winslet"
+    ],
+    "plot": "Titanic - Star-crossed lovers meet aboard the doomed luxury liner",
+    "budget": "200M",
+    "collection": "2.2B",
+    "imdb_rating": 7.9,
+    "release_year": 1997,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 146,
+    "title": "Avatar",
+    "year": 2009,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "James Cameron",
+    "actors": [
+      "Sam Worthington",
+      "Zoe Saldana"
+    ],
+    "plot": "Avatar - Marine on alien planet joins natives against human exploitation",
+    "budget": "237M",
+    "collection": "2.9B",
+    "imdb_rating": 7.9,
+    "release_year": 2009,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 147,
+    "title": "Jurassic Park",
+    "year": 1993,
+    "language": "English",
+    "country": "USA",
+    "genres": "Adventure|Sci-Fi",
+    "director": "Steven Spielberg",
+    "actors": [
+      "Sam Neill",
+      "Laura Dern"
+    ],
+    "plot": "Jurassic Park - Cloned dinosaurs escape containment in island theme park",
+    "budget": "63M",
+    "collection": "1B",
+    "imdb_rating": 8.2,
+    "release_year": 1993,
+    "primary_genre": "Adventure"
+  },
+  {
+    "movie_id": 148,
+    "title": "The Shining",
+    "year": 1980,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Thriller",
+    "director": "Stanley Kubrick",
+    "actors": [
+      "Jack Nicholson",
+      "Shelley Duvall"
+    ],
+    "plot": "The Shining - Isolated hotel caretaker descends into murderous madness",
+    "budget": "19M",
+    "collection": "44M",
+    "imdb_rating": 8.4,
+    "release_year": 1980,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 149,
+    "title": "Back to the Future",
+    "year": 1985,
+    "language": "English",
+    "country": "USA",
+    "genres": "Adventure|Comedy",
+    "director": "Robert Zemeckis",
+    "actors": [
+      "Michael J. Fox",
+      "Christopher Lloyd"
+    ],
+    "plot": "Back to the Future - Teen accidentally travels back in time in a DeLorean",
+    "budget": "19M",
+    "collection": "389M",
+    "imdb_rating": 8.5,
+    "release_year": 1985,
+    "primary_genre": "Adventure"
+  },
+  {
+    "movie_id": 150,
+    "title": "The Terminator",
+    "year": 1984,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "James Cameron",
+    "actors": [
+      "Arnold Schwarzenegger",
+      "Linda Hamilton"
+    ],
+    "plot": "The Terminator - Cyborg assassin sent from future to kill a waitress",
+    "budget": "6.4M",
+    "collection": "78M",
+    "imdb_rating": 8.1,
+    "release_year": 1984,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 151,
+    "title": "Alien",
+    "year": 1979,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Horror",
+    "director": "Ridley Scott",
+    "actors": [
+      "Sigourney Weaver"
+    ],
+    "plot": "Alien - Space crew encounters deadly extraterrestrial organism aboard ship",
+    "budget": "11M",
+    "collection": "203M",
+    "imdb_rating": 8.5,
+    "release_year": 1979,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 152,
+    "title": "Jaws",
+    "year": 1975,
+    "language": "English",
+    "country": "USA",
+    "genres": "Thriller|Adventure",
+    "director": "Steven Spielberg",
+    "actors": [
+      "Roy Scheider",
+      "Robert Shaw"
+    ],
+    "plot": "Jaws - Sheriff hunts a massive great white shark terrorizing beaches",
+    "budget": "9M",
+    "collection": "470M",
+    "imdb_rating": 8.1,
+    "release_year": 1975,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 153,
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Adventure",
+    "director": "Steven Spielberg",
+    "actors": [
+      "Harrison Ford"
+    ],
+    "plot": "Raiders of the Lost Ark - Archaeologist races Nazis to find the biblical Ark",
+    "budget": "20M",
+    "collection": "389M",
+    "imdb_rating": 8.4,
+    "release_year": 1981,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 154,
+    "title": "Star Wars A New Hope",
+    "year": 1977,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Adventure",
+    "director": "George Lucas",
+    "actors": [
+      "Mark Hamill",
+      "Harrison Ford"
+    ],
+    "plot": "Star Wars A New Hope - Farm boy joins rebels to destroy planet-killing space station",
+    "budget": "11M",
+    "collection": "775M",
+    "imdb_rating": 8.6,
+    "release_year": 1977,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 155,
+    "title": "The Empire Strikes Back",
+    "year": 1980,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Adventure",
+    "director": "Irvin Kershner",
+    "actors": [
+      "Mark Hamill",
+      "Harrison Ford"
+    ],
+    "plot": "The Empire Strikes Back - Rebel alliance faces devastating Imperial counterattack",
+    "budget": "18M",
+    "collection": "538M",
+    "imdb_rating": 8.7,
+    "release_year": 1980,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 156,
+    "title": "Rocky",
+    "year": 1976,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Sports",
+    "director": "John G. Avildsen",
+    "actors": [
+      "Sylvester Stallone"
+    ],
+    "plot": "Rocky - Unknown boxer gets shot at world heavyweight championship",
+    "budget": "1M",
+    "collection": "225M",
+    "imdb_rating": 8.1,
+    "release_year": 1976,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 157,
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "language": "English",
+    "country": "USA",
+    "genres": "War|Drama",
+    "director": "Steven Spielberg",
+    "actors": [
+      "Tom Hanks",
+      "Matt Damon"
+    ],
+    "plot": "Saving Private Ryan - Squad searches for a paratrooper during D-Day invasion",
+    "budget": "70M",
+    "collection": "482M",
+    "imdb_rating": 8.6,
+    "release_year": 1998,
+    "primary_genre": "War"
+  },
+  {
+    "movie_id": 158,
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "language": "English",
+    "country": "USA",
+    "genres": "Thriller|Crime",
+    "director": "Jonathan Demme",
+    "actors": [
+      "Jodie Foster",
+      "Anthony Hopkins"
+    ],
+    "plot": "The Silence of the Lambs - FBI trainee seeks imprisoned cannibals help to catch killer",
+    "budget": "19M",
+    "collection": "273M",
+    "imdb_rating": 8.6,
+    "release_year": 1991,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 159,
+    "title": "Se7en",
+    "year": 1995,
+    "language": "English",
+    "country": "USA",
+    "genres": "Crime|Thriller",
+    "director": "David Fincher",
+    "actors": [
+      "Brad Pitt",
+      "Morgan Freeman"
+    ],
+    "plot": "Se7en - Detectives hunt serial killer using seven deadly sins",
+    "budget": "33M",
+    "collection": "327M",
+    "imdb_rating": 8.6,
+    "release_year": 1995,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 160,
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama",
+    "director": "Gus Van Sant",
+    "actors": [
+      "Matt Damon",
+      "Robin Williams"
+    ],
+    "plot": "Good Will Hunting - Genius janitor gets therapy to unlock his potential",
+    "budget": "10M",
+    "collection": "226M",
+    "imdb_rating": 8.3,
+    "release_year": 1997,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 161,
+    "title": "The Departed",
+    "year": 2006,
+    "language": "English",
+    "country": "USA",
+    "genres": "Crime|Thriller",
+    "director": "Martin Scorsese",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Matt Damon",
+      "Jack Nicholson"
+    ],
+    "plot": "The Departed - Mole in police and mole in mob race to identify each other",
+    "budget": "90M",
+    "collection": "291M",
+    "imdb_rating": 8.5,
+    "release_year": 2006,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 162,
+    "title": "Django Unchained",
+    "year": 2012,
+    "language": "English",
+    "country": "USA",
+    "genres": "Western|Drama",
+    "director": "Quentin Tarantino",
+    "actors": [
+      "Jamie Foxx",
+      "Christoph Waltz"
+    ],
+    "plot": "Django Unchained - Freed slave teams with bounty hunter to rescue his wife",
+    "budget": "100M",
+    "collection": "425M",
+    "imdb_rating": 8.5,
+    "release_year": 2012,
+    "primary_genre": "Western"
+  },
+  {
+    "movie_id": 163,
+    "title": "The Wolf of Wall Street",
+    "year": 2013,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Crime",
+    "director": "Martin Scorsese",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Jonah Hill"
+    ],
+    "plot": "The Wolf of Wall Street - Stockbroker rises to wealth through fraud and corruption",
+    "budget": "100M",
+    "collection": "392M",
+    "imdb_rating": 8.2,
+    "release_year": 2013,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 164,
+    "title": "Mad Max Fury Road",
+    "year": 2015,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "George Miller",
+    "actors": [
+      "Tom Hardy",
+      "Charlize Theron"
+    ],
+    "plot": "Mad Max Fury Road - Warrior and rebel flee across wasteland from tyrant warlord",
+    "budget": "150M",
+    "collection": "380M",
+    "imdb_rating": 8.1,
+    "release_year": 2015,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 165,
+    "title": "Whiplash",
+    "year": 2014,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Music",
+    "director": "Damien Chazelle",
+    "actors": [
+      "Miles Teller",
+      "J.K. Simmons"
+    ],
+    "plot": "Whiplash - Jazz drummer pushed to limits by ruthless instructor",
+    "budget": "3.3M",
+    "collection": "49M",
+    "imdb_rating": 8.5,
+    "release_year": 2014,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 166,
+    "title": "La La Land",
+    "year": 2016,
+    "language": "English",
+    "country": "USA",
+    "genres": "Romance|Music",
+    "director": "Damien Chazelle",
+    "actors": [
+      "Ryan Gosling",
+      "Emma Stone"
+    ],
+    "plot": "La La Land - Jazz pianist and actress chase dreams in Los Angeles",
+    "budget": "30M",
+    "collection": "446M",
+    "imdb_rating": 8.0,
+    "release_year": 2016,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 167,
+    "title": "The Social Network",
+    "year": 2010,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Drama",
+    "director": "David Fincher",
+    "actors": [
+      "Jesse Eisenberg",
+      "Andrew Garfield"
+    ],
+    "plot": "The Social Network - Harvard student creates Facebook amid lawsuits and betrayal",
+    "budget": "40M",
+    "collection": "225M",
+    "imdb_rating": 7.8,
+    "release_year": 2010,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 168,
+    "title": "A Beautiful Mind",
+    "year": 2001,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Drama",
+    "director": "Ron Howard",
+    "actors": [
+      "Russell Crowe",
+      "Jennifer Connelly"
+    ],
+    "plot": "A Beautiful Mind - Mathematical genius battles schizophrenia while making breakthroughs",
+    "budget": "58M",
+    "collection": "316M",
+    "imdb_rating": 8.2,
+    "release_year": 2001,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 169,
+    "title": "Braveheart",
+    "year": 1995,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Biography",
+    "director": "Mel Gibson",
+    "actors": [
+      "Mel Gibson",
+      "Sophie Marceau"
+    ],
+    "plot": "Braveheart - Scottish warrior leads revolt against English tyranny",
+    "budget": "72M",
+    "collection": "210M",
+    "imdb_rating": 8.4,
+    "release_year": 1995,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 170,
+    "title": "The Green Mile",
+    "year": 1999,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Fantasy",
+    "director": "Frank Darabont",
+    "actors": [
+      "Tom Hanks",
+      "Michael Clarke Duncan"
+    ],
+    "plot": "The Green Mile - Death row guard discovers an inmates miraculous healing power",
+    "budget": "60M",
+    "collection": "286M",
+    "imdb_rating": 8.6,
+    "release_year": 1999,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 171,
+    "title": "Cast Away",
+    "year": 2000,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Adventure",
+    "director": "Robert Zemeckis",
+    "actors": [
+      "Tom Hanks"
+    ],
+    "plot": "Cast Away - FedEx executive survives alone on deserted island for years",
+    "budget": "90M",
+    "collection": "430M",
+    "imdb_rating": 7.8,
+    "release_year": 2000,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 172,
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "language": "English",
+    "country": "USA",
+    "genres": "Crime|Thriller",
+    "director": "Coen Brothers",
+    "actors": [
+      "Javier Bardem",
+      "Josh Brolin"
+    ],
+    "plot": "No Country for Old Men - Hunter finds drug money pursued by unstoppable hitman",
+    "budget": "25M",
+    "collection": "171M",
+    "imdb_rating": 8.2,
+    "release_year": 2007,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 173,
+    "title": "Parasite",
+    "year": 2019,
+    "language": "English",
+    "country": "South Korea",
+    "genres": "Thriller|Drama",
+    "director": "Bong Joon-ho",
+    "actors": [
+      "Song Kang-ho",
+      "Choi Woo-shik"
+    ],
+    "plot": "Parasite - Poor family infiltrates wealthy household with devastating consequences",
+    "budget": "11M",
+    "collection": "266M",
+    "imdb_rating": 8.5,
+    "release_year": 2019,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 174,
+    "title": "Get Out",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Thriller",
+    "director": "Jordan Peele",
+    "actors": [
+      "Daniel Kaluuya",
+      "Allison Williams"
+    ],
+    "plot": "Get Out - Black man uncovers disturbing secret at girlfriends white family estate",
+    "budget": "4.5M",
+    "collection": "255M",
+    "imdb_rating": 7.7,
+    "release_year": 2017,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 175,
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Comedy",
+    "director": "Daniels",
+    "actors": [
+      "Michelle Yeoh",
+      "Ke Huy Quan"
+    ],
+    "plot": "Everything Everywhere All at Once - Laundromat owner jumps through multiverses to save reality",
+    "budget": "25M",
+    "collection": "141M",
+    "imdb_rating": 7.8,
+    "release_year": 2022,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 176,
+    "title": "Oppenheimer",
+    "year": 2023,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Drama",
+    "director": "Christopher Nolan",
+    "actors": [
+      "Cillian Murphy",
+      "Robert Downey Jr."
+    ],
+    "plot": "Oppenheimer - Physicist leads Manhattan Project haunted by atomic bomb consequences",
+    "budget": "100M",
+    "collection": "952M",
+    "imdb_rating": 8.3,
+    "release_year": 2023,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 177,
+    "title": "Top Gun Maverick",
+    "year": 2022,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Drama",
+    "director": "Joseph Kosinski",
+    "actors": [
+      "Tom Cruise",
+      "Miles Teller"
+    ],
+    "plot": "Top Gun Maverick - Veteran pilot trains Top Gun graduates for impossible mission",
+    "budget": "170M",
+    "collection": "1.5B",
+    "imdb_rating": 8.2,
+    "release_year": 2022,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 178,
+    "title": "John Wick",
+    "year": 2014,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Thriller",
+    "director": "Chad Stahelski",
+    "actors": [
+      "Keanu Reeves"
+    ],
+    "plot": "John Wick - Retired assassin goes on rampage after gangsters kill his dog",
+    "budget": "20M",
+    "collection": "86M",
+    "imdb_rating": 7.4,
+    "release_year": 2014,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 179,
+    "title": "Joker",
+    "year": 2019,
+    "language": "English",
+    "country": "USA",
+    "genres": "Crime|Drama",
+    "director": "Todd Phillips",
+    "actors": [
+      "Joaquin Phoenix",
+      "Robert De Niro"
+    ],
+    "plot": "Joker - Failed comedian descends into madness becoming iconic villain",
+    "budget": "55M",
+    "collection": "1.07B",
+    "imdb_rating": 8.4,
+    "release_year": 2019,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 180,
+    "title": "The Batman",
+    "year": 2022,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Crime",
+    "director": "Matt Reeves",
+    "actors": [
+      "Robert Pattinson",
+      "Zoe Kravitz"
+    ],
+    "plot": "The Batman - Young Batman investigates corruption with the Riddlers clues",
+    "budget": "185M",
+    "collection": "772M",
+    "imdb_rating": 7.8,
+    "release_year": 2022,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 181,
+    "title": "Avengers Endgame",
+    "year": 2019,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Adventure",
+    "director": "Russo Brothers",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans"
+    ],
+    "plot": "Avengers Endgame - Superheroes attempt to reverse universal destruction in time heist",
+    "budget": "356M",
+    "collection": "2.8B",
+    "imdb_rating": 8.4,
+    "release_year": 2019,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 182,
+    "title": "Iron Man",
+    "year": 2008,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "Jon Favreau",
+    "actors": [
+      "Robert Downey Jr.",
+      "Gwyneth Paltrow"
+    ],
+    "plot": "Iron Man - Billionaire builds powered suit to fight weapons dealers",
+    "budget": "140M",
+    "collection": "585M",
+    "imdb_rating": 7.9,
+    "release_year": 2008,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 183,
+    "title": "Black Panther",
+    "year": 2018,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Adventure",
+    "director": "Ryan Coogler",
+    "actors": [
+      "Chadwick Boseman",
+      "Michael B. Jordan"
+    ],
+    "plot": "Black Panther - King of hidden African nation defends throne from challenger",
+    "budget": "200M",
+    "collection": "1.3B",
+    "imdb_rating": 7.3,
+    "release_year": 2018,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 184,
+    "title": "Spider-Man No Way Home",
+    "year": 2021,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Adventure",
+    "director": "Jon Watts",
+    "actors": [
+      "Tom Holland",
+      "Zendaya"
+    ],
+    "plot": "Spider-Man No Way Home - Multiverse tears open bringing villains from other dimensions",
+    "budget": "200M",
+    "collection": "1.9B",
+    "imdb_rating": 8.2,
+    "release_year": 2021,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 185,
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Comedy",
+    "director": "James Gunn",
+    "actors": [
+      "Chris Pratt",
+      "Zoe Saldana"
+    ],
+    "plot": "Guardians of the Galaxy - Ragtag space outlaws unite to save the galaxy from destruction",
+    "budget": "170M",
+    "collection": "773M",
+    "imdb_rating": 8.0,
+    "release_year": 2014,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 186,
+    "title": "The Avengers",
+    "year": 2012,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Adventure",
+    "director": "Joss Whedon",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans"
+    ],
+    "plot": "The Avengers - Earths mightiest heroes unite against alien invasion",
+    "budget": "220M",
+    "collection": "1.5B",
+    "imdb_rating": 8.0,
+    "release_year": 2012,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 187,
+    "title": "Wonder Woman",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Fantasy",
+    "director": "Patty Jenkins",
+    "actors": [
+      "Gal Gadot",
+      "Chris Pine"
+    ],
+    "plot": "Wonder Woman - Amazon warrior princess enters World War I to stop Ares",
+    "budget": "149M",
+    "collection": "823M",
+    "imdb_rating": 7.4,
+    "release_year": 2017,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 188,
+    "title": "Frozen",
+    "year": 2013,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Fantasy",
+    "director": "Chris Buck;Jennifer Lee",
+    "actors": [
+      "Kristen Bell",
+      "Idina Menzel"
+    ],
+    "plot": "Frozen - Princess sets out to find sister whose powers froze the kingdom",
+    "budget": "150M",
+    "collection": "1.3B",
+    "imdb_rating": 7.4,
+    "release_year": 2013,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 189,
+    "title": "Toy Story",
+    "year": 1995,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Comedy",
+    "director": "John Lasseter",
+    "actors": [
+      "Tom Hanks",
+      "Tim Allen"
+    ],
+    "plot": "Toy Story - Toys come alive and compete for owners affection",
+    "budget": "30M",
+    "collection": "373M",
+    "imdb_rating": 8.3,
+    "release_year": 1995,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 190,
+    "title": "Finding Nemo",
+    "year": 2003,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Adventure",
+    "director": "Andrew Stanton",
+    "actors": [
+      "Albert Brooks",
+      "Ellen DeGeneres"
+    ],
+    "plot": "Finding Nemo - Clownfish crosses ocean to find his captured son",
+    "budget": "94M",
+    "collection": "940M",
+    "imdb_rating": 8.2,
+    "release_year": 2003,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 191,
+    "title": "The Lion King",
+    "year": 1994,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Adventure",
+    "director": "Roger Allers;Rob Minkoff",
+    "actors": [
+      "Matthew Broderick",
+      "James Earl Jones"
+    ],
+    "plot": "The Lion King - Lion cub reclaims his kingdom from treacherous uncle",
+    "budget": "45M",
+    "collection": "969M",
+    "imdb_rating": 8.5,
+    "release_year": 1994,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 192,
+    "title": "Up",
+    "year": 2009,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Adventure",
+    "director": "Pete Docter",
+    "actors": [
+      "Ed Asner",
+      "Jordan Nagai"
+    ],
+    "plot": "Up - Elderly man flies house with balloons to fulfill dream",
+    "budget": "175M",
+    "collection": "735M",
+    "imdb_rating": 8.3,
+    "release_year": 2009,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 193,
+    "title": "Inside Out",
+    "year": 2015,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Comedy",
+    "director": "Pete Docter",
+    "actors": [
+      "Amy Poehler",
+      "Phyllis Smith"
+    ],
+    "plot": "Inside Out - Emotions inside a girls mind navigate her move to new city",
+    "budget": "175M",
+    "collection": "857M",
+    "imdb_rating": 8.1,
+    "release_year": 2015,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 194,
+    "title": "Coco",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Fantasy",
+    "director": "Lee Unkrich",
+    "actors": [
+      "Anthony Gonzalez"
+    ],
+    "plot": "Coco - Boy enters Land of the Dead to find his musician ancestor",
+    "budget": "175M",
+    "collection": "807M",
+    "imdb_rating": 8.4,
+    "release_year": 2017,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 195,
+    "title": "WALL-E",
+    "year": 2008,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Sci-Fi",
+    "director": "Andrew Stanton",
+    "actors": [
+      "Ben Burtt"
+    ],
+    "plot": "WALL-E - Lonely robot on abandoned Earth finds love and humanitys future",
+    "budget": "180M",
+    "collection": "521M",
+    "imdb_rating": 8.4,
+    "release_year": 2008,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 196,
+    "title": "Dunkirk",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "War|Action",
+    "director": "Christopher Nolan",
+    "actors": [
+      "Fionn Whitehead",
+      "Tom Hardy"
+    ],
+    "plot": "Dunkirk - Allied soldiers evacuated from beaches under enemy fire",
+    "budget": "100M",
+    "collection": "526M",
+    "imdb_rating": 7.8,
+    "release_year": 2017,
+    "primary_genre": "War"
+  },
+  {
+    "movie_id": 197,
+    "title": "Tenet",
+    "year": 2020,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "Christopher Nolan",
+    "actors": [
+      "John David Washington",
+      "Robert Pattinson"
+    ],
+    "plot": "Tenet - Agent uses time inversion to prevent World War III",
+    "budget": "200M",
+    "collection": "365M",
+    "imdb_rating": 7.3,
+    "release_year": 2020,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 198,
+    "title": "The Hunger Games",
+    "year": 2012,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|Sci-Fi",
+    "director": "Gary Ross",
+    "actors": [
+      "Jennifer Lawrence",
+      "Josh Hutcherson"
+    ],
+    "plot": "The Hunger Games - Teen fights for survival in televised death competition",
+    "budget": "78M",
+    "collection": "694M",
+    "imdb_rating": 7.2,
+    "release_year": 2012,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 199,
+    "title": "Gone Girl",
+    "year": 2014,
+    "language": "English",
+    "country": "USA",
+    "genres": "Thriller|Mystery",
+    "director": "David Fincher",
+    "actors": [
+      "Ben Affleck",
+      "Rosamund Pike"
+    ],
+    "plot": "Gone Girl - Wifes disappearance reveals dark secrets in a marriage",
+    "budget": "61M",
+    "collection": "369M",
+    "imdb_rating": 8.1,
+    "release_year": 2014,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 200,
+    "title": "The Pianist",
+    "year": 2002,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|War",
+    "director": "Roman Polanski",
+    "actors": [
+      "Adrien Brody"
+    ],
+    "plot": "The Pianist - Jewish pianist survives Warsaw ghetto during Nazi occupation",
+    "budget": "35M",
+    "collection": "120M",
+    "imdb_rating": 8.5,
+    "release_year": 2002,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 201,
+    "title": "Barbie",
+    "year": 2023,
+    "language": "English",
+    "country": "USA",
+    "genres": "Comedy|Fantasy",
+    "director": "Greta Gerwig",
+    "actors": [
+      "Margot Robbie",
+      "Ryan Gosling"
+    ],
+    "plot": "Barbie - Doll ventures into real world and discovers self-identity",
+    "budget": "145M",
+    "collection": "1.4B",
+    "imdb_rating": 6.8,
+    "release_year": 2023,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 202,
+    "title": "Dune",
+    "year": 2021,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Adventure",
+    "director": "Denis Villeneuve",
+    "actors": [
+      "Timothee Chalamet",
+      "Zendaya"
+    ],
+    "plot": "Dune - Young heir travels to dangerous desert planet for spice control",
+    "budget": "165M",
+    "collection": "402M",
+    "imdb_rating": 8.0,
+    "release_year": 2021,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 203,
+    "title": "Dune Part Two",
+    "year": 2024,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Adventure",
+    "director": "Denis Villeneuve",
+    "actors": [
+      "Timothee Chalamet",
+      "Zendaya"
+    ],
+    "plot": "Dune Part Two - Messiah leads desert warriors against galactic oppressors",
+    "budget": "190M",
+    "collection": "711M",
+    "imdb_rating": 8.5,
+    "release_year": 2024,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 204,
+    "title": "The Prestige",
+    "year": 2006,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Mystery",
+    "director": "Christopher Nolan",
+    "actors": [
+      "Christian Bale",
+      "Hugh Jackman"
+    ],
+    "plot": "The Prestige - Rival magicians obsessive feud leads to dangerous consequences",
+    "budget": "40M",
+    "collection": "109M",
+    "imdb_rating": 8.5,
+    "release_year": 2006,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 205,
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "language": "English",
+    "country": "USA",
+    "genres": "War|Drama",
+    "director": "Quentin Tarantino",
+    "actors": [
+      "Brad Pitt",
+      "Christoph Waltz"
+    ],
+    "plot": "Inglourious Basterds - Jewish soldiers plot to assassinate Nazi leaders in occupied France",
+    "budget": "70M",
+    "collection": "321M",
+    "imdb_rating": 8.4,
+    "release_year": 2009,
+    "primary_genre": "War"
+  },
+  {
+    "movie_id": 206,
+    "title": "Shutter Island",
+    "year": 2010,
+    "language": "English",
+    "country": "USA",
+    "genres": "Thriller|Mystery",
+    "director": "Martin Scorsese",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Mark Ruffalo"
+    ],
+    "plot": "Shutter Island - U.S. Marshal investigates asylum disappearance uncovering dark truth",
+    "budget": "80M",
+    "collection": "295M",
+    "imdb_rating": 8.2,
+    "release_year": 2010,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 207,
+    "title": "The Truman Show",
+    "year": 1998,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Comedy",
+    "director": "Peter Weir",
+    "actors": [
+      "Jim Carrey",
+      "Ed Harris"
+    ],
+    "plot": "The Truman Show - Man discovers his entire life is a television show",
+    "budget": "60M",
+    "collection": "264M",
+    "imdb_rating": 8.2,
+    "release_year": 1998,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 208,
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "language": "English",
+    "country": "USA",
+    "genres": "Romance|Sci-Fi",
+    "director": "Michel Gondry",
+    "actors": [
+      "Jim Carrey",
+      "Kate Winslet"
+    ],
+    "plot": "Eternal Sunshine of the Spotless Mind - Couple erases memories of each other after painful breakup",
+    "budget": "20M",
+    "collection": "72M",
+    "imdb_rating": 8.3,
+    "release_year": 2004,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 209,
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Thriller",
+    "director": "Denis Villeneuve",
+    "actors": [
+      "Ryan Gosling",
+      "Harrison Ford"
+    ],
+    "plot": "Blade Runner 2049 - Replicant cop uncovers secret threatening humanitys future",
+    "budget": "150M",
+    "collection": "259M",
+    "imdb_rating": 8.0,
+    "release_year": 2017,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 210,
+    "title": "There Will Be Blood",
+    "year": 2007,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama",
+    "director": "Paul Thomas Anderson",
+    "actors": [
+      "Daniel Day-Lewis"
+    ],
+    "plot": "There Will Be Blood - Ruthless oilman builds empire destroying everything in his path",
+    "budget": "25M",
+    "collection": "76M",
+    "imdb_rating": 8.2,
+    "release_year": 2007,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 211,
+    "title": "Knives Out",
+    "year": 2019,
+    "language": "English",
+    "country": "USA",
+    "genres": "Mystery|Comedy",
+    "director": "Rian Johnson",
+    "actors": [
+      "Daniel Craig",
+      "Chris Evans"
+    ],
+    "plot": "Knives Out - Detective investigates wealthy familys patriarchs suspicious death",
+    "budget": "40M",
+    "collection": "311M",
+    "imdb_rating": 7.9,
+    "release_year": 2019,
+    "primary_genre": "Mystery"
+  },
+  {
+    "movie_id": 212,
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "language": "English",
+    "country": "USA",
+    "genres": "Comedy|Drama",
+    "director": "Wes Anderson",
+    "actors": [
+      "Ralph Fiennes",
+      "Tony Revolori"
+    ],
+    "plot": "The Grand Budapest Hotel - Legendary concierge framed for murder flees with lobby boy",
+    "budget": "25M",
+    "collection": "173M",
+    "imdb_rating": 8.1,
+    "release_year": 2014,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 213,
+    "title": "Gravity",
+    "year": 2013,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Thriller",
+    "director": "Alfonso Cuaron",
+    "actors": [
+      "Sandra Bullock",
+      "George Clooney"
+    ],
+    "plot": "Gravity - Astronaut fights for survival after space station destruction",
+    "budget": "100M",
+    "collection": "723M",
+    "imdb_rating": 7.7,
+    "release_year": 2013,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 214,
+    "title": "Bohemian Rhapsody",
+    "year": 2018,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Music",
+    "director": "Bryan Singer",
+    "actors": [
+      "Rami Malek"
+    ],
+    "plot": "Bohemian Rhapsody - Freddie Mercurys journey as lead singer of Queen",
+    "budget": "52M",
+    "collection": "903M",
+    "imdb_rating": 7.9,
+    "release_year": 2018,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 215,
+    "title": "A Quiet Place",
+    "year": 2018,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Thriller",
+    "director": "John Krasinski",
+    "actors": [
+      "John Krasinski",
+      "Emily Blunt"
+    ],
+    "plot": "A Quiet Place - Family survives monsters that hunt by sound in silence",
+    "budget": "17M",
+    "collection": "340M",
+    "imdb_rating": 7.5,
+    "release_year": 2018,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 216,
+    "title": "The Revenant",
+    "year": 2015,
+    "language": "English",
+    "country": "USA",
+    "genres": "Adventure|Drama",
+    "director": "Alejandro Gonzalez Inarritu",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Tom Hardy"
+    ],
+    "plot": "The Revenant - Frontiersman survives bear attack and betrayal seeking revenge",
+    "budget": "135M",
+    "collection": "533M",
+    "imdb_rating": 8.0,
+    "release_year": 2015,
+    "primary_genre": "Adventure"
+  },
+  {
+    "movie_id": 217,
+    "title": "1917",
+    "year": 2019,
+    "language": "English",
+    "country": "USA",
+    "genres": "War|Drama",
+    "director": "Sam Mendes",
+    "actors": [
+      "George MacKay",
+      "Dean-Charles Chapman"
+    ],
+    "plot": "1917 - Two soldiers race across enemy territory to deliver critical message",
+    "budget": "95M",
+    "collection": "384M",
+    "imdb_rating": 8.2,
+    "release_year": 2019,
+    "primary_genre": "War"
+  },
+  {
+    "movie_id": 218,
+    "title": "The Exorcist",
+    "year": 1973,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Thriller",
+    "director": "William Friedkin",
+    "actors": [
+      "Linda Blair",
+      "Max von Sydow"
+    ],
+    "plot": "The Exorcist - Mother seeks help when daughter is possessed by a demon",
+    "budget": "12M",
+    "collection": "441M",
+    "imdb_rating": 8.1,
+    "release_year": 1973,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 219,
+    "title": "Hereditary",
+    "year": 2018,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Drama",
+    "director": "Ari Aster",
+    "actors": [
+      "Toni Collette",
+      "Alex Wolff"
+    ],
+    "plot": "Hereditary - Family unravels terrifying secrets after grandmothers death",
+    "budget": "10M",
+    "collection": "79M",
+    "imdb_rating": 7.3,
+    "release_year": 2018,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 220,
+    "title": "The Conjuring",
+    "year": 2013,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Thriller",
+    "director": "James Wan",
+    "actors": [
+      "Vera Farmiga",
+      "Patrick Wilson"
+    ],
+    "plot": "The Conjuring - Paranormal investigators help a family in a haunted farmhouse",
+    "budget": "20M",
+    "collection": "319M",
+    "imdb_rating": 7.5,
+    "release_year": 2013,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 221,
+    "title": "Us",
+    "year": 2019,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Thriller",
+    "director": "Jordan Peele",
+    "actors": [
+      "Lupita Nyongo",
+      "Winston Duke"
+    ],
+    "plot": "Us - Family confronted by sinister doppelgangers on vacation",
+    "budget": "20M",
+    "collection": "255M",
+    "imdb_rating": 6.8,
+    "release_year": 2019,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 222,
+    "title": "It",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Fantasy",
+    "director": "Andy Muschietti",
+    "actors": [
+      "Bill Skarsgard",
+      "Jaeden Martell"
+    ],
+    "plot": "It - Children face a shapeshifting clown terrorizing their town",
+    "budget": "35M",
+    "collection": "700M",
+    "imdb_rating": 7.3,
+    "release_year": 2017,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 223,
+    "title": "Midsommar",
+    "year": 2019,
+    "language": "English",
+    "country": "USA",
+    "genres": "Horror|Drama",
+    "director": "Ari Aster",
+    "actors": [
+      "Florence Pugh",
+      "Jack Reynor"
+    ],
+    "plot": "Midsommar - Couple attends Swedish midsummer festival hiding dark rituals",
+    "budget": "9M",
+    "collection": "48M",
+    "imdb_rating": 7.1,
+    "release_year": 2019,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 224,
+    "title": "Tumbbad",
+    "year": 2018,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Horror|Fantasy",
+    "director": "Rahi Anil Barve",
+    "actors": [
+      "Sohum Shah"
+    ],
+    "plot": "Tumbbad - Man obsessively pursues a mythological treasure across generations",
+    "budget": "5 Cr",
+    "collection": "13 Cr",
+    "imdb_rating": 8.3,
+    "release_year": 2018,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 225,
+    "title": "Pee Mak",
+    "year": 2013,
+    "language": "Thai",
+    "country": "Thailand",
+    "genres": "Horror|Comedy",
+    "director": "Banjong Pisanthanakun",
+    "actors": [
+      "Mario Maurer"
+    ],
+    "plot": "Pee Mak - Soldier returns from war to a wife who may be a ghost",
+    "budget": "3M",
+    "collection": "33M",
+    "imdb_rating": 7.2,
+    "release_year": 2013,
+    "primary_genre": "Horror"
+  },
+  {
+    "movie_id": 226,
+    "title": "Zodiac",
+    "year": 2007,
+    "language": "English",
+    "country": "USA",
+    "genres": "Mystery|Crime",
+    "director": "David Fincher",
+    "actors": [
+      "Jake Gyllenhaal",
+      "Robert Downey Jr."
+    ],
+    "plot": "Zodiac - Cartoonist becomes obsessed with tracking the Zodiac killer",
+    "budget": "65M",
+    "collection": "84M",
+    "imdb_rating": 7.7,
+    "release_year": 2007,
+    "primary_genre": "Mystery"
+  },
+  {
+    "movie_id": 227,
+    "title": "Prisoners",
+    "year": 2013,
+    "language": "English",
+    "country": "USA",
+    "genres": "Mystery|Thriller",
+    "director": "Denis Villeneuve",
+    "actors": [
+      "Hugh Jackman",
+      "Jake Gyllenhaal"
+    ],
+    "plot": "Prisoners - Father takes matters into own hands when daughters go missing",
+    "budget": "46M",
+    "collection": "122M",
+    "imdb_rating": 8.1,
+    "release_year": 2013,
+    "primary_genre": "Mystery"
+  },
+  {
+    "movie_id": 228,
+    "title": "Mystic River",
+    "year": 2003,
+    "language": "English",
+    "country": "USA",
+    "genres": "Mystery|Drama",
+    "director": "Clint Eastwood",
+    "actors": [
+      "Sean Penn",
+      "Tim Robbins",
+      "Kevin Bacon"
+    ],
+    "plot": "Mystic River - Three childhood friends reunited by a murder investigation",
+    "budget": "25M",
+    "collection": "156M",
+    "imdb_rating": 7.9,
+    "release_year": 2003,
+    "primary_genre": "Mystery"
+  },
+  {
+    "movie_id": 229,
+    "title": "Talaash",
+    "year": 2012,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Mystery|Thriller",
+    "director": "Reema Kagti",
+    "actors": [
+      "Aamir Khan",
+      "Kareena Kapoor",
+      "Rani Mukerji"
+    ],
+    "plot": "Talaash - Inspector investigates a celebrity death with a supernatural twist",
+    "budget": "35 Cr",
+    "collection": "89 Cr",
+    "imdb_rating": 7.2,
+    "release_year": 2012,
+    "primary_genre": "Mystery"
+  },
+  {
+    "movie_id": 230,
+    "title": "Drishyam 2",
+    "year": 2021,
+    "language": "Malayalam",
+    "country": "India",
+    "genres": "Mystery|Thriller",
+    "director": "Jeethu Joseph",
+    "actors": [
+      "Mohanlal"
+    ],
+    "plot": "Drishyam 2 - Family man faces renewed investigation six years after crime",
+    "budget": "20 Cr",
+    "collection": "155 Cr",
+    "imdb_rating": 8.4,
+    "release_year": 2021,
+    "primary_genre": "Mystery"
+  },
+  {
+    "movie_id": 231,
+    "title": "Aashiqui 2",
+    "year": 2013,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Music",
+    "director": "Mohit Suri",
+    "actors": [
+      "Aditya Roy Kapur",
+      "Shraddha Kapoor"
+    ],
+    "plot": "Aashiqui 2 - Fading singer helps a young talent rise while he self-destructs",
+    "budget": "16 Cr",
+    "collection": "109 Cr",
+    "imdb_rating": 7.4,
+    "release_year": 2013,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 232,
+    "title": "Rocketry The Nambi Effect",
+    "year": 2022,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Music",
+    "director": "R. Madhavan",
+    "actors": [
+      "R. Madhavan"
+    ],
+    "plot": "Rocketry The Nambi Effect - Untold story of ISRO scientist wrongly accused of espionage",
+    "budget": "50 Cr",
+    "collection": "40 Cr",
+    "imdb_rating": 8.8,
+    "release_year": 2022,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 233,
+    "title": "Chamkila",
+    "year": 2024,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Music",
+    "director": "Imtiaz Ali",
+    "actors": [
+      "Diljit Dosanjh",
+      "Parineeti Chopra"
+    ],
+    "plot": "Chamkila - Rise and tragic end of Punjabs biggest pop star",
+    "budget": "70 Cr",
+    "collection": "OTT",
+    "imdb_rating": 7.8,
+    "release_year": 2024,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 234,
+    "title": "A Star Is Born",
+    "year": 2018,
+    "language": "English",
+    "country": "USA",
+    "genres": "Romance|Music",
+    "director": "Bradley Cooper",
+    "actors": [
+      "Bradley Cooper",
+      "Lady Gaga"
+    ],
+    "plot": "A Star Is Born - Musician discovers and falls in love with a struggling artist",
+    "budget": "36M",
+    "collection": "436M",
+    "imdb_rating": 7.6,
+    "release_year": 2018,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 235,
+    "title": "Amadeus",
+    "year": 1984,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Music",
+    "director": "Milos Forman",
+    "actors": [
+      "F. Murray Abraham",
+      "Tom Hulce"
+    ],
+    "plot": "Amadeus - Jealous composer plots against the genius Wolfgang Mozart",
+    "budget": "18M",
+    "collection": "91M",
+    "imdb_rating": 8.4,
+    "release_year": 1984,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 236,
+    "title": "8 Mile",
+    "year": 2002,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Music",
+    "director": "Curtis Hanson",
+    "actors": [
+      "Eminem",
+      "Kim Basinger"
+    ],
+    "plot": "8 Mile - Detroit rapper battles through poverty to prove himself",
+    "budget": "41M",
+    "collection": "242M",
+    "imdb_rating": 7.1,
+    "release_year": 2002,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 237,
+    "title": "Udaan",
+    "year": 2010,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Music",
+    "director": "Vikramaditya Motwane",
+    "actors": [
+      "Rajat Barmecha"
+    ],
+    "plot": "Udaan - Teen escapes abusive father to pursue his passion for writing",
+    "budget": "4 Cr",
+    "collection": "4.7 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2010,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 238,
+    "title": "Lagaan",
+    "year": 2001,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Sports",
+    "director": "Ashutosh Gowariker",
+    "actors": [
+      "Aamir Khan"
+    ],
+    "plot": "Lagaan - Villagers challenge British rulers to a cricket match to avoid tax",
+    "budget": "25 Cr",
+    "collection": "65 Cr",
+    "imdb_rating": 8.1,
+    "release_year": 2001,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 239,
+    "title": "Mary Kom",
+    "year": 2014,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Biography|Sports",
+    "director": "Omung Kumar",
+    "actors": [
+      "Priyanka Chopra"
+    ],
+    "plot": "Mary Kom - Biopic of Indian boxing champion Mary Kom from Manipur",
+    "budget": "30 Cr",
+    "collection": "62 Cr",
+    "imdb_rating": 6.8,
+    "release_year": 2014,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 240,
+    "title": "Sultan",
+    "year": 2016,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Sports|Drama",
+    "director": "Ali Abbas Zafar",
+    "actors": [
+      "Salman Khan",
+      "Anushka Sharma"
+    ],
+    "plot": "Sultan - Retired wrestler returns to the ring for his estranged wife",
+    "budget": "75 Cr",
+    "collection": "300 Cr",
+    "imdb_rating": 6.2,
+    "release_year": 2016,
+    "primary_genre": "Sports"
+  },
+  {
+    "movie_id": 241,
+    "title": "Toofaan",
+    "year": 2021,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Sports|Drama",
+    "director": "Rakeysh Omprakash Mehra",
+    "actors": [
+      "Farhan Akhtar"
+    ],
+    "plot": "Toofaan - Street thug transforms into a national-level boxer",
+    "budget": "50 Cr",
+    "collection": "OTT",
+    "imdb_rating": 6.7,
+    "release_year": 2021,
+    "primary_genre": "Sports"
+  },
+  {
+    "movie_id": 242,
+    "title": "Creed",
+    "year": 2015,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Sports",
+    "director": "Ryan Coogler",
+    "actors": [
+      "Michael B. Jordan",
+      "Sylvester Stallone"
+    ],
+    "plot": "Creed - Apollos son trains under Rocky to make his own legacy",
+    "budget": "35M",
+    "collection": "173M",
+    "imdb_rating": 7.6,
+    "release_year": 2015,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 243,
+    "title": "Raging Bull",
+    "year": 1980,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Sports",
+    "director": "Martin Scorsese",
+    "actors": [
+      "Robert De Niro",
+      "Joe Pesci"
+    ],
+    "plot": "Raging Bull - Self-destructive boxer rises and falls inside and outside ring",
+    "budget": "18M",
+    "collection": "23M",
+    "imdb_rating": 8.2,
+    "release_year": 1980,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 244,
+    "title": "Moneyball",
+    "year": 2011,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Sports",
+    "director": "Bennett Miller",
+    "actors": [
+      "Brad Pitt",
+      "Jonah Hill"
+    ],
+    "plot": "Moneyball - Manager uses analytics to build a winning baseball team",
+    "budget": "50M",
+    "collection": "110M",
+    "imdb_rating": 7.6,
+    "release_year": 2011,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 245,
+    "title": "Chariots of Fire",
+    "year": 1981,
+    "language": "English",
+    "country": "UK",
+    "genres": "Biography|Sports",
+    "director": "Hugh Hudson",
+    "actors": [
+      "Ben Cross",
+      "Ian Charleson"
+    ],
+    "plot": "Chariots of Fire - Two British athletes compete in 1924 Olympics with different motives",
+    "budget": "5.5M",
+    "collection": "59M",
+    "imdb_rating": 7.2,
+    "release_year": 1981,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 246,
+    "title": "The Good the Bad and the Ugly",
+    "year": 1966,
+    "language": "English",
+    "country": "Italy",
+    "genres": "Western|Adventure",
+    "director": "Sergio Leone",
+    "actors": [
+      "Clint Eastwood",
+      "Lee Van Cleef"
+    ],
+    "plot": "The Good the Bad and the Ugly - Three gunmen compete for Confederate gold during Civil War",
+    "budget": "1.2M",
+    "collection": "25M",
+    "imdb_rating": 8.8,
+    "release_year": 1966,
+    "primary_genre": "Western"
+  },
+  {
+    "movie_id": 247,
+    "title": "Unforgiven",
+    "year": 1992,
+    "language": "English",
+    "country": "USA",
+    "genres": "Western|Drama",
+    "director": "Clint Eastwood",
+    "actors": [
+      "Clint Eastwood",
+      "Gene Hackman",
+      "Morgan Freeman"
+    ],
+    "plot": "Unforgiven - Retired outlaw takes one last job to help a friend",
+    "budget": "14M",
+    "collection": "159M",
+    "imdb_rating": 8.2,
+    "release_year": 1992,
+    "primary_genre": "Western"
+  },
+  {
+    "movie_id": 248,
+    "title": "True Grit",
+    "year": 2010,
+    "language": "English",
+    "country": "USA",
+    "genres": "Western|Adventure",
+    "director": "Coen Brothers",
+    "actors": [
+      "Jeff Bridges",
+      "Hailee Steinfeld",
+      "Matt Damon"
+    ],
+    "plot": "True Grit - Young girl hires a tough marshal to track her fathers killer",
+    "budget": "38M",
+    "collection": "252M",
+    "imdb_rating": 7.6,
+    "release_year": 2010,
+    "primary_genre": "Western"
+  },
+  {
+    "movie_id": 249,
+    "title": "The Hateful Eight",
+    "year": 2015,
+    "language": "English",
+    "country": "USA",
+    "genres": "Western|Mystery",
+    "director": "Quentin Tarantino",
+    "actors": [
+      "Samuel L. Jackson",
+      "Kurt Russell"
+    ],
+    "plot": "The Hateful Eight - Bounty hunters trapped in blizzard discover deadly betrayal",
+    "budget": "44M",
+    "collection": "155M",
+    "imdb_rating": 7.8,
+    "release_year": 2015,
+    "primary_genre": "Western"
+  },
+  {
+    "movie_id": 250,
+    "title": "Tombstone",
+    "year": 1993,
+    "language": "English",
+    "country": "USA",
+    "genres": "Western|Action",
+    "director": "George P. Cosmatos",
+    "actors": [
+      "Kurt Russell",
+      "Val Kilmer"
+    ],
+    "plot": "Tombstone - Wyatt Earp and Doc Holliday clash with outlaw Cowboys",
+    "budget": "25M",
+    "collection": "56M",
+    "imdb_rating": 7.8,
+    "release_year": 1993,
+    "primary_genre": "Western"
+  },
+  {
+    "movie_id": 251,
+    "title": "My Name Is Khan",
+    "year": 2010,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Family",
+    "director": "Karan Johar",
+    "actors": [
+      "Shah Rukh Khan",
+      "Kajol"
+    ],
+    "plot": "My Name Is Khan - Autistic Muslim man journeys across America to meet the president",
+    "budget": "40 Cr",
+    "collection": "80 Cr",
+    "imdb_rating": 8.0,
+    "release_year": 2010,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 252,
+    "title": "Paa",
+    "year": 2009,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Family",
+    "director": "R. Balki",
+    "actors": [
+      "Amitabh Bachchan",
+      "Abhishek Bachchan",
+      "Vidya Balan"
+    ],
+    "plot": "Paa - Boy with progeria teaches his parents the meaning of life",
+    "budget": "26 Cr",
+    "collection": "55 Cr",
+    "imdb_rating": 7.3,
+    "release_year": 2009,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 253,
+    "title": "Hum Aapke Hain Koun",
+    "year": 1994,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|Family",
+    "director": "Sooraj Barjatya",
+    "actors": [
+      "Salman Khan",
+      "Madhuri Dixit"
+    ],
+    "plot": "Hum Aapke Hain Koun - Two families bond through celebrations and unexpected tragedy",
+    "budget": "3 Cr",
+    "collection": "135 Cr",
+    "imdb_rating": 7.3,
+    "release_year": 1994,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 254,
+    "title": "The Pursuit of Happyness",
+    "year": 2006,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|Family",
+    "director": "Gabriele Muccino",
+    "actors": [
+      "Will Smith",
+      "Jaden Smith"
+    ],
+    "plot": "The Pursuit of Happyness - Homeless father and son struggle toward a better life",
+    "budget": "55M",
+    "collection": "307M",
+    "imdb_rating": 8.0,
+    "release_year": 2006,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 255,
+    "title": "Home Alone",
+    "year": 1990,
+    "language": "English",
+    "country": "USA",
+    "genres": "Comedy|Family",
+    "director": "Chris Columbus",
+    "actors": [
+      "Macaulay Culkin",
+      "Joe Pesci"
+    ],
+    "plot": "Home Alone - Kid left behind defends home from bumbling burglars at Christmas",
+    "budget": "18M",
+    "collection": "476M",
+    "imdb_rating": 7.7,
+    "release_year": 1990,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 256,
+    "title": "E.T. the Extra-Terrestrial",
+    "year": 1982,
+    "language": "English",
+    "country": "USA",
+    "genres": "Sci-Fi|Family",
+    "director": "Steven Spielberg",
+    "actors": [
+      "Henry Thomas",
+      "Drew Barrymore"
+    ],
+    "plot": "E.T. the Extra-Terrestrial - Boy befriends a stranded alien and helps it phone home",
+    "budget": "10.5M",
+    "collection": "793M",
+    "imdb_rating": 7.9,
+    "release_year": 1982,
+    "primary_genre": "Sci-Fi"
+  },
+  {
+    "movie_id": 257,
+    "title": "Spirited Away",
+    "year": 2001,
+    "language": "Japanese",
+    "country": "Japan",
+    "genres": "Animation|Family",
+    "director": "Hayao Miyazaki",
+    "actors": [
+      "Rumi Hiiragi",
+      "Miyu Irino"
+    ],
+    "plot": "Spirited Away - Girl enters spirit world to save her transformed parents",
+    "budget": "19M",
+    "collection": "395M",
+    "imdb_rating": 8.6,
+    "release_year": 2001,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 258,
+    "title": "Wonder",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Family",
+    "director": "Stephen Chbosky",
+    "actors": [
+      "Jacob Tremblay",
+      "Julia Roberts"
+    ],
+    "plot": "Wonder - Boy with facial differences navigates public school for first time",
+    "budget": "20M",
+    "collection": "305M",
+    "imdb_rating": 8.0,
+    "release_year": 2017,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 259,
+    "title": "Lincoln",
+    "year": 2012,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|History",
+    "director": "Steven Spielberg",
+    "actors": [
+      "Daniel Day-Lewis",
+      "Sally Field"
+    ],
+    "plot": "Lincoln - President fights to pass 13th Amendment and end slavery",
+    "budget": "65M",
+    "collection": "275M",
+    "imdb_rating": 7.3,
+    "release_year": 2012,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 260,
+    "title": "Jodhaa Akbar",
+    "year": 2008,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Romance|History",
+    "director": "Ashutosh Gowariker",
+    "actors": [
+      "Hrithik Roshan",
+      "Aishwarya Rai"
+    ],
+    "plot": "Jodhaa Akbar - Mughal emperor falls in love with a Rajput princess",
+    "budget": "40 Cr",
+    "collection": "52 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2008,
+    "primary_genre": "Romance"
+  },
+  {
+    "movie_id": 261,
+    "title": "Bajirao Mastani",
+    "year": 2015,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|History",
+    "director": "Sanjay Leela Bhansali",
+    "actors": [
+      "Ranveer Singh",
+      "Deepika Padukone",
+      "Priyanka Chopra"
+    ],
+    "plot": "Bajirao Mastani - Maratha warrior falls for a Muslim warrior princess",
+    "budget": "145 Cr",
+    "collection": "187 Cr",
+    "imdb_rating": 7.2,
+    "release_year": 2015,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 262,
+    "title": "Panipat",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|History",
+    "director": "Ashutosh Gowariker",
+    "actors": [
+      "Arjun Kapoor",
+      "Kriti Sanon"
+    ],
+    "plot": "Panipat - Third Battle of Panipat between Marathas and Afghan invaders",
+    "budget": "92 Cr",
+    "collection": "35 Cr",
+    "imdb_rating": 5.6,
+    "release_year": 2019,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 263,
+    "title": "Gandhi",
+    "year": 1982,
+    "language": "English",
+    "country": "UK",
+    "genres": "Biography|History",
+    "director": "Richard Attenborough",
+    "actors": [
+      "Ben Kingsley"
+    ],
+    "plot": "Gandhi - Life of Mahatma Gandhi from South Africa to Indian independence",
+    "budget": "22M",
+    "collection": "128M",
+    "imdb_rating": 8.0,
+    "release_year": 1982,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 264,
+    "title": "Dunkirk",
+    "year": 2017,
+    "language": "English",
+    "country": "USA",
+    "genres": "War|History",
+    "director": "Christopher Nolan",
+    "actors": [
+      "Fionn Whitehead",
+      "Tom Hardy"
+    ],
+    "plot": "Dunkirk - Allied soldiers desperate evacuation from French beaches",
+    "budget": "100M",
+    "collection": "526M",
+    "imdb_rating": 7.8,
+    "release_year": 2017,
+    "primary_genre": "War"
+  },
+  {
+    "movie_id": 265,
+    "title": "The Imitation Game",
+    "year": 2014,
+    "language": "English",
+    "country": "UK",
+    "genres": "Biography|History",
+    "director": "Morten Tyldum",
+    "actors": [
+      "Benedict Cumberbatch",
+      "Keira Knightley"
+    ],
+    "plot": "The Imitation Game - Alan Turing cracks Nazi Enigma code during World War II",
+    "budget": "14M",
+    "collection": "233M",
+    "imdb_rating": 8.0,
+    "release_year": 2014,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 266,
+    "title": "12 Years a Slave",
+    "year": 2013,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|History",
+    "director": "Steve McQueen",
+    "actors": [
+      "Chiwetel Ejiofor",
+      "Lupita Nyongo"
+    ],
+    "plot": "12 Years a Slave - Free man kidnapped and sold into slavery fights for freedom",
+    "budget": "20M",
+    "collection": "187M",
+    "imdb_rating": 8.1,
+    "release_year": 2013,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 267,
+    "title": "Jolly LLB 2",
+    "year": 2017,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Comedy|Legal",
+    "director": "Subhash Kapoor",
+    "actors": [
+      "Akshay Kumar"
+    ],
+    "plot": "Jolly LLB 2 - Small-time lawyer takes on a powerful encounter case",
+    "budget": "50 Cr",
+    "collection": "117 Cr",
+    "imdb_rating": 7.2,
+    "release_year": 2017,
+    "primary_genre": "Comedy"
+  },
+  {
+    "movie_id": 268,
+    "title": "Section 375",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Legal",
+    "director": "Ajay Bahl",
+    "actors": [
+      "Akshaye Khanna",
+      "Richa Chadha"
+    ],
+    "plot": "Section 375 - Legal drama exploring consent and truth in a rape case",
+    "budget": "7 Cr",
+    "collection": "13 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2019,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 269,
+    "title": "A Few Good Men",
+    "year": 1992,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Legal",
+    "director": "Rob Reiner",
+    "actors": [
+      "Tom Cruise",
+      "Jack Nicholson",
+      "Demi Moore"
+    ],
+    "plot": "A Few Good Men - Military lawyer uncovers a deadly cover-up at Guantanamo Bay",
+    "budget": "40M",
+    "collection": "243M",
+    "imdb_rating": 7.7,
+    "release_year": 1992,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 270,
+    "title": "To Kill a Mockingbird",
+    "year": 1962,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|Legal",
+    "director": "Robert Mulligan",
+    "actors": [
+      "Gregory Peck"
+    ],
+    "plot": "To Kill a Mockingbird - Lawyer defends a black man accused of rape in the racist South",
+    "budget": "2M",
+    "collection": "13M",
+    "imdb_rating": 8.3,
+    "release_year": 1962,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 271,
+    "title": "The Lincoln Lawyer",
+    "year": 2011,
+    "language": "English",
+    "country": "USA",
+    "genres": "Crime|Legal",
+    "director": "Brad Furman",
+    "actors": [
+      "Matthew McConaughey",
+      "Ryan Phillippe"
+    ],
+    "plot": "The Lincoln Lawyer - Defense attorney discovers his client may be a serial killer",
+    "budget": "40M",
+    "collection": "85M",
+    "imdb_rating": 7.3,
+    "release_year": 2011,
+    "primary_genre": "Crime"
+  },
+  {
+    "movie_id": 272,
+    "title": "Nayak",
+    "year": 2001,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|Political",
+    "director": "S. Shankar",
+    "actors": [
+      "Anil Kapoor"
+    ],
+    "plot": "Nayak - TV journalist becomes Chief Minister for a day and fights corruption",
+    "budget": "20 Cr",
+    "collection": "25 Cr",
+    "imdb_rating": 7.5,
+    "release_year": 2001,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 273,
+    "title": "Raajneeti",
+    "year": 2010,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Thriller|Political",
+    "director": "Prakash Jha",
+    "actors": [
+      "Ranbir Kapoor",
+      "Ajay Devgn",
+      "Katrina Kaif"
+    ],
+    "plot": "Raajneeti - Mahabharata-inspired political power struggle within a family",
+    "budget": "40 Cr",
+    "collection": "86 Cr",
+    "imdb_rating": 6.6,
+    "release_year": 2010,
+    "primary_genre": "Thriller"
+  },
+  {
+    "movie_id": 274,
+    "title": "Shrek",
+    "year": 2001,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Comedy",
+    "director": "Andrew Adamson;Vicky Jenson",
+    "actors": [
+      "Mike Myers",
+      "Eddie Murphy"
+    ],
+    "plot": "Shrek - Ogre rescues a princess to reclaim his swamp from fairy tale creatures",
+    "budget": "60M",
+    "collection": "484M",
+    "imdb_rating": 7.9,
+    "release_year": 2001,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 275,
+    "title": "Ratatouille",
+    "year": 2007,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Comedy",
+    "director": "Brad Bird",
+    "actors": [
+      "Patton Oswalt",
+      "Ian Holm"
+    ],
+    "plot": "Ratatouille - Rat with culinary dreams teams with a clumsy chef in Paris",
+    "budget": "150M",
+    "collection": "623M",
+    "imdb_rating": 8.1,
+    "release_year": 2007,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 276,
+    "title": "Zootopia",
+    "year": 2016,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Comedy",
+    "director": "Byron Howard;Rich Moore",
+    "actors": [
+      "Ginnifer Goodwin",
+      "Jason Bateman"
+    ],
+    "plot": "Zootopia - Bunny cop and fox con artist uncover a city-wide conspiracy",
+    "budget": "150M",
+    "collection": "1B",
+    "imdb_rating": 8.0,
+    "release_year": 2016,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 277,
+    "title": "Spider-Man Into the Spider-Verse",
+    "year": 2018,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Action",
+    "director": "Bob Persichetti",
+    "actors": [
+      "Shameik Moore",
+      "Jake Johnson"
+    ],
+    "plot": "Spider-Man Into the Spider-Verse - Teen becomes Spider-Man and meets alternate universe counterparts",
+    "budget": "90M",
+    "collection": "375M",
+    "imdb_rating": 8.4,
+    "release_year": 2018,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 278,
+    "title": "Kung Fu Panda",
+    "year": 2008,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Action",
+    "director": "Mark Osborne;John Stevenson",
+    "actors": [
+      "Jack Black",
+      "Dustin Hoffman"
+    ],
+    "plot": "Kung Fu Panda - Clumsy panda chosen as the legendary Dragon Warrior",
+    "budget": "130M",
+    "collection": "631M",
+    "imdb_rating": 7.6,
+    "release_year": 2008,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 279,
+    "title": "Moana",
+    "year": 2016,
+    "language": "English",
+    "country": "USA",
+    "genres": "Animation|Adventure",
+    "director": "Ron Clements;John Musker",
+    "actors": [
+      "Aulii Cravalho",
+      "Dwayne Johnson"
+    ],
+    "plot": "Moana - Polynesian girl sails to save her island with a demigod",
+    "budget": "150M",
+    "collection": "643M",
+    "imdb_rating": 7.6,
+    "release_year": 2016,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 280,
+    "title": "Howls Moving Castle",
+    "year": 2004,
+    "language": "Japanese",
+    "country": "Japan",
+    "genres": "Animation|Fantasy",
+    "director": "Hayao Miyazaki",
+    "actors": [
+      "Chieko Baisho"
+    ],
+    "plot": "Howls Moving Castle - Cursed girl finds refuge in a wizards magical moving castle",
+    "budget": "24M",
+    "collection": "235M",
+    "imdb_rating": 8.2,
+    "release_year": 2004,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 281,
+    "title": "My Neighbor Totoro",
+    "year": 1988,
+    "language": "Japanese",
+    "country": "Japan",
+    "genres": "Animation|Family",
+    "director": "Hayao Miyazaki",
+    "actors": [
+      "Noriko Hidaka"
+    ],
+    "plot": "My Neighbor Totoro - Two sisters befriend magical forest spirits in rural Japan",
+    "budget": "3.7M",
+    "collection": "40M",
+    "imdb_rating": 8.2,
+    "release_year": 1988,
+    "primary_genre": "Animation"
+  },
+  {
+    "movie_id": 282,
+    "title": "Hacksaw Ridge",
+    "year": 2016,
+    "language": "English",
+    "country": "USA",
+    "genres": "Biography|War",
+    "director": "Mel Gibson",
+    "actors": [
+      "Andrew Garfield"
+    ],
+    "plot": "Hacksaw Ridge - Conscientious objector saves 75 lives in WWII without a weapon",
+    "budget": "40M",
+    "collection": "175M",
+    "imdb_rating": 8.1,
+    "release_year": 2016,
+    "primary_genre": "Biography"
+  },
+  {
+    "movie_id": 283,
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|War",
+    "director": "Francis Ford Coppola",
+    "actors": [
+      "Martin Sheen",
+      "Marlon Brando"
+    ],
+    "plot": "Apocalypse Now - Captain sent to assassinate a rogue colonel in Vietnam jungle",
+    "budget": "31M",
+    "collection": "150M",
+    "imdb_rating": 8.4,
+    "release_year": 1979,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 284,
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "language": "English",
+    "country": "USA",
+    "genres": "Drama|War",
+    "director": "Stanley Kubrick",
+    "actors": [
+      "Matthew Modine",
+      "R. Lee Ermey"
+    ],
+    "plot": "Full Metal Jacket - Marines journey from boot camp to the horrors of Vietnam war",
+    "budget": "30M",
+    "collection": "120M",
+    "imdb_rating": 8.3,
+    "release_year": 1987,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 285,
+    "title": "Black Hawk Down",
+    "year": 2001,
+    "language": "English",
+    "country": "USA",
+    "genres": "Action|War",
+    "director": "Ridley Scott",
+    "actors": [
+      "Josh Hartnett",
+      "Ewan McGregor"
+    ],
+    "plot": "Black Hawk Down - US soldiers fight for survival during Battle of Mogadishu",
+    "budget": "92M",
+    "collection": "172M",
+    "imdb_rating": 7.7,
+    "release_year": 2001,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 286,
+    "title": "Border",
+    "year": 1997,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|War",
+    "director": "J.P. Dutta",
+    "actors": [
+      "Sunny Deol",
+      "Sunil Shetty",
+      "Akshaye Khanna"
+    ],
+    "plot": "Border - Indian soldiers defend the Longewala post during 1971 war",
+    "budget": "10 Cr",
+    "collection": "30 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 1997,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 287,
+    "title": "LOC Kargil",
+    "year": 2003,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|War",
+    "director": "J.P. Dutta",
+    "actors": [
+      "Sanjay Dutt",
+      "Ajay Devgn"
+    ],
+    "plot": "LOC Kargil - Indian Army battles Pakistani forces during Kargil War",
+    "budget": "25 Cr",
+    "collection": "12 Cr",
+    "imdb_rating": 5.9,
+    "release_year": 2003,
+    "primary_genre": "Action"
+  },
+  {
+    "movie_id": 288,
+    "title": "Lakshya",
+    "year": 2004,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Drama|War",
+    "director": "Farhan Akhtar",
+    "actors": [
+      "Hrithik Roshan",
+      "Preity Zinta"
+    ],
+    "plot": "Lakshya - Aimless young man finds purpose during Kargil conflict",
+    "budget": "28 Cr",
+    "collection": "22 Cr",
+    "imdb_rating": 7.8,
+    "release_year": 2004,
+    "primary_genre": "Drama"
+  },
+  {
+    "movie_id": 289,
+    "title": "Uri The Surgical Strike",
+    "year": 2019,
+    "language": "Hindi",
+    "country": "India",
+    "genres": "Action|War",
+    "director": "Aditya Dhar",
+    "actors": [
+      "Vicky Kaushal"
+    ],
+    "plot": "Uri The Surgical Strike - Indian Army executes surgical strikes across the border",
+    "budget": "35 Cr",
+    "collection": "342 Cr",
+    "imdb_rating": 8.2,
+    "release_year": 2019,
+    "primary_genre": "Action"
+  }
+]

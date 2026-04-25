@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+training.log
+
+# Large data files (auto-downloaded by train.py)
+data/ratings.csv
+
+# Temporary / debug scripts
+check_data.py
+create_custom_dataset.py
+create_enhanced_dataset.py
+create_expanded_dataset.py
+create_massive_dataset.py
+
+# Distribution
+dist/
+build/
+*.egg-info/
